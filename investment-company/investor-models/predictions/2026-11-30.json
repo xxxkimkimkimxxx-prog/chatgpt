@@ -1,0 +1,199 @@
+{
+  "date": "2026-11-30",
+  "predictionLockedAt": null,
+  "informationCutoff": "2026-11-30 08:00 JST target; exact cutoff unverified",
+  "benchmarkEligible": false,
+  "backfilled": false,
+  "independentExecutionVerified": false,
+  "commonCandidateSet": [
+    "9009",
+    "285A",
+    "6857",
+    "3237"
+  ],
+  "modelPredictions": [
+    {
+      "agentId": 35,
+      "topPick": "285A",
+      "avoidPick": null,
+      "predictions": [
+        {
+          "code": "9009",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "salient_news",
+            "momentum"
+          ],
+          "thesis": "純利益393→642億円、配当22→30円との二次情報",
+          "invalidation": "OLC株売却益中心、営業利益修正小幅"
+        },
+        {
+          "code": "285A",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "salient_news",
+            "momentum"
+          ],
+          "thesis": "11/27終値8450、始値7950、出来高218138600",
+          "invalidation": "急騰後の利益確定、過大GU、同業失速"
+        },
+        {
+          "code": "6857",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "salient_news",
+            "momentum"
+          ],
+          "thesis": "11/27終値26585、+7.06%",
+          "invalidation": "AI買い戻し一巡、金利上昇"
+        },
+        {
+          "code": "3237",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "salient_news",
+            "momentum"
+          ],
+          "thesis": "GPUサーバー5.2億円受注との二次情報、11/27 14時",
+          "invalidation": "既出材料、利益寄与不明、流動性不足"
+        }
+      ]
+    },
+    {
+      "agentId": 36,
+      "topPick": "9009",
+      "avoidPick": "3237",
+      "predictions": [
+        {
+          "code": "9009",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "fresh_catalyst",
+            "price_action"
+          ],
+          "thesis": "一次IR、鉄道同業、VWAPと出来高確認",
+          "invalidation": "OLC株売却益中心、営業利益修正小幅"
+        },
+        {
+          "code": "285A",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "fresh_catalyst",
+            "price_action"
+          ],
+          "thesis": "メモリ同業・VWAP・8562高値を確認",
+          "invalidation": "急騰後の利益確定、過大GU、同業失速"
+        },
+        {
+          "code": "6857",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "fresh_catalyst",
+            "price_action"
+          ],
+          "thesis": "東エレク・ディスコ・先物とVWAP一致",
+          "invalidation": "AI買い戻し一巡、金利上昇"
+        },
+        {
+          "code": "3237",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "NO_TRADE",
+          "confidence": "low",
+          "reasonTags": [
+            "fresh_catalyst",
+            "price_action"
+          ],
+          "thesis": "一次IR・採算・板厚・売買代金確認",
+          "invalidation": "既出材料、利益寄与不明、流動性不足"
+        }
+      ]
+    },
+    {
+      "agentId": 37,
+      "topPick": null,
+      "avoidPick": "3237",
+      "predictions": [
+        {
+          "code": "9009",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "expectation_gap",
+            "liquidity"
+          ],
+          "thesis": "期待差・執行容量未確認",
+          "invalidation": "OLC株売却益中心、営業利益修正小幅"
+        },
+        {
+          "code": "285A",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "expectation_gap",
+            "liquidity"
+          ],
+          "thesis": "期待差・執行容量未確認",
+          "invalidation": "急騰後の利益確定、過大GU、同業失速"
+        },
+        {
+          "code": "6857",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "expectation_gap",
+            "liquidity"
+          ],
+          "thesis": "期待差・執行容量未確認",
+          "invalidation": "AI買い戻し一巡、金利上昇"
+        },
+        {
+          "code": "3237",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "NO_TRADE",
+          "confidence": "low",
+          "reasonTags": [
+            "expectation_gap",
+            "liquidity"
+          ],
+          "thesis": "期待差・執行容量未確認",
+          "invalidation": "既出材料、利益寄与不明、流動性不足"
+        }
+      ]
+    }
+  ],
+  "evidenceGap": [
+    "7:30原本・テーマsummary・市場情報活動原本404",
+    "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+    "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+    "独立モデル実行と厳密8:00固定未証明"
+  ]
+}
