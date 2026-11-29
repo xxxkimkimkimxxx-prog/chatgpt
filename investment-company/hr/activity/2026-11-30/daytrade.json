@@ -1,0 +1,964 @@
+{
+  "date": "2026-11-30",
+  "independentExecutionVerified": false,
+  "activitySaveFailure": false,
+  "evidenceGap": [
+    "7:30原本・テーマsummary・市場情報活動原本404",
+    "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+    "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+    "独立モデル実行と厳密8:00固定未証明"
+  ],
+  "agents": [
+    {
+      "agentId": 1,
+      "title": "投資委員会議長",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "半導体急騰後の追随リスクを反映し京成を3→1位、半導体を各1段降格"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "半導体急騰後の追随リスクを反映し京成を3→1位、半導体を各1段降格",
+      "candidatesPromoted": [
+        "9009"
+      ],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 2,
+      "title": "投資方針・コンプライアンス担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "古い保有情報を使用せず最終決裁ユーザー"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "古い保有情報を使用せず最終決裁ユーザー",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 3,
+      "title": "データ検証責任者",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "285A前日始値7950終値8450、始値比6.29%を補完"
+      ],
+      "novelContribution": "285A前日始値7950終値8450、始値比6.29%を補完",
+      "decisionImpact": "285A前日始値7950終値8450、始値比6.29%を補完",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": true
+    },
+    {
+      "agentId": 4,
+      "title": "グローバルマクロ担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "米株反発、短縮取引"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "米株反発、短縮取引",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 5,
+      "title": "金利・為替・商品担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "米10年4.930%参考値、金利逆風"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "米10年4.930%参考値、金利逆風",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 6,
+      "title": "米国株・AI担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "米NASDAQ+2.31%"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "米NASDAQ+2.31%",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 7,
+      "title": "日本市場・セクター担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "日経58711.11、TOPIX3815.20"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "日経58711.11、TOPIX3815.20",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 8,
+      "title": "TDnet・IR・イベント担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "京成修正・増配の二次情報、一次未確認"
+      ],
+      "novelContribution": "京成修正・増配の二次情報、一次未確認",
+      "decisionImpact": "京成修正・増配の二次情報、一次未確認",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 9,
+      "title": "スクリーニング・PTS担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "JX夜間PTS1935.1、-2.24%"
+      ],
+      "novelContribution": "JX夜間PTS1935.1、-2.24%",
+      "decisionImpact": "JX夜間PTS1935.1、-2.24%",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 15,
+      "title": "デイトレ・価格行動担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "初動高安とVWAP条件"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "初動高安とVWAP条件",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 16,
+      "title": "出来高・需給・板担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "出来高・板・スプレッド確認を必須"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "出来高・板・スプレッド確認を必須",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 18,
+      "title": "執行設計担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "条件成立まで発注なし、単元未満株の約定方式確認"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "条件成立まで発注なし、単元未満株の約定方式確認",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 20,
+      "title": "ポジション・RR担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "価格確定前RR未算定"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "価格確定前RR未算定",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 21,
+      "title": "イベント・ストレス担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "月末フロー・短縮取引の反動"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "月末フロー・短縮取引の反動",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 22,
+      "title": "流動性・ギャップ担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "3237板薄警戒"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "3237板薄警戒",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [
+        "3237板薄警戒"
+      ],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 23,
+      "title": "空売りファンド担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "半導体急騰後の利益確定リスク"
+      ],
+      "novelContribution": "半導体急騰後の利益確定リスク",
+      "decisionImpact": "半導体急騰後の利益確定リスク",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [
+        "半導体急騰後の利益確定リスク"
+      ],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 24,
+      "title": "前提破壊担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "京成利益増は一過性中心"
+      ],
+      "novelContribution": "京成利益増は一過性中心",
+      "decisionImpact": "京成利益増は一過性中心",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [
+        "京成利益増は一過性中心"
+      ],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 25,
+      "title": "失敗パターン担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "GU追随禁止、前日比と始値比分離"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "GU追随禁止、前日比と始値比分離",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [
+        "GU追随禁止、前日比と始値比分離"
+      ],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 28,
+      "title": "機関投資家需給担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "機関実フロー未取得"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "機関実フロー未取得",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 29,
+      "title": "決算期待値担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "コンセンサス未取得"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "コンセンサス未取得",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 32,
+      "title": "ニュース・技術トレンド発掘担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "GPU受注報道発掘"
+      ],
+      "novelContribution": "GPU受注報道発掘",
+      "decisionImpact": "GPU受注報道発掘",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 33,
+      "title": "テーマ・バリューチェーンマッピング担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "GPU販売と利益を区別"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "GPU販売と利益を区別",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 34,
+      "title": "テーマ実需・収益感応度検証担当",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "一次IR未確認につきTheme正式採用なし"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "一次IR未確認につきTheme正式採用なし",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 35,
+      "title": "初心者投資家モデル",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "材料・モメンタム重視"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "材料・モメンタム重視",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 36,
+      "title": "玄人個人投資家モデル",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "価格行動と材料新鮮度重視"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "価格行動と材料新鮮度重視",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 37,
+      "title": "機関投資家モデル",
+      "taskPerformed": "役割別分析",
+      "keyFindings": [
+        "期待差と流動性不足で保留"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "期待差と流動性不足で保留",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "7:30原本・テーマsummary・市場情報活動原本404",
+        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+        "独立モデル実行と厳密8:00固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202611271070/",
+        "https://fx.minkabu.jp/news/385648",
+        "https://minkabu.jp/stock/285A/daily_bar",
+        "https://s.minkabu.jp/stock/6857/news/4673305",
+        "https://alumina-ai.jp/record/2026-11-27/",
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://herokabu.com/news/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    }
+  ],
+  "improvements": [
+    {
+      "improvementId": "EXP-20261102-01",
+      "applied": true,
+      "affectedCandidates": [
+        "9009",
+        "285A",
+        "6857"
+      ],
+      "rankDelta": {
+        "6857": -1,
+        "9009": 2,
+        "285A": -1
+      },
+      "conditionChanges": "GU追随禁止、京成一過性利益確認",
+      "reason": "No.23/25 accepted; No.24/29 conditional"
+    },
+    {
+      "improvementId": "EXP-20261102-02",
+      "applied": true,
+      "affectedCandidates": [
+        "9009",
+        "285A",
+        "6857",
+        "3237"
+      ],
+      "rankDelta": 0,
+      "conditionChanges": "執行と方向を分離",
+      "reason": "実測なし"
+    },
+    {
+      "improvementId": "EXP-20261102-03",
+      "applied": true,
+      "affectedCandidates": [],
+      "rankDelta": 0,
+      "conditionChanges": "古い保有・実績・監視blocked",
+      "reason": "10/14,10/5,10/2"
+    }
+  ],
+  "opposition": [
+    {
+      "agentId": 23,
+      "decision": "accepted",
+      "reason": "半導体急騰",
+      "rankDelta": {
+        "6857": -1,
+        "285A": -1
+      }
+    },
+    {
+      "agentId": 24,
+      "decision": "conditional",
+      "reason": "京成一過性利益",
+      "conditionChanges": "営業利益修正確認"
+    },
+    {
+      "agentId": 25,
+      "decision": "accepted",
+      "reason": "GU追随回避"
+    },
+    {
+      "agentId": 29,
+      "decision": "conditional",
+      "reason": "期待差未取得"
+    }
+  ],
+  "priorReviewBackfill": {
+    "code": "285A",
+    "previousClose": 7762,
+    "open": 7950,
+    "close": 8450,
+    "openToClose": 0.06289308176100628,
+    "previousCloseToClose": 0.08863694923988663,
+    "source": "https://minkabu.jp/stock/285A/daily_bar",
+    "backfilled": true,
+    "executionVerified": false
+  },
+  "inputFreshness": {
+    "holdings": "2026-10-14 blocked",
+    "performance": "2026-10-05 blocked",
+    "watchlist": "2026-10-02 blocked",
+    "marketLatest": "2026-11-02 blocked"
+  }
+}
