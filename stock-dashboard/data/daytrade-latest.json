@@ -1,28 +1,28 @@
 {
-  "date": "2026-11-27",
-  "status": "watch_only",
-  "market": {
-    "nikkeiClose": 57499.16,
-    "nikkeiOpen": 57429.54,
-    "topixClose": 3750.4
-  },
+  "date": "2026-11-30",
+  "status": "watch",
   "candidates": [
     {
-      "code": "4450",
-      "name": "パワーソリューションズ",
+      "code": "9009",
+      "name": "京成電鉄",
       "category": "Fresh Catalyst",
-      "material": "通期経常を一転微増益へ上方修正（速報）",
-      "risk": "修正幅・期待差未確認、小型株の板薄",
-      "entry": "初動高値突破、VWAP上、IT同業比優位、板厚確認",
+      "material": "純利益393→642億円、配当22→30円との二次情報",
+      "buyCondition": "一次IR、鉄道同業、VWAPと出来高確認",
+      "rejectCondition": "OLC株売却益中心、営業利益修正小幅",
+      "invalidation": "初動安値割れ又は同業不一致",
+      "preWarningRank": 3,
       "rank": 1,
+      "rankDelta": 2,
       "confidence": "low",
-      "probability": null,
+      "upProbability": null,
       "pts": null,
       "institutionalFlow": null,
-      "rr": null,
       "expectedProfit": null,
-      "plannedLoss": null,
-      "skip": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致",
+      "maxPlannedLoss": null,
+      "rr": null,
+      "entryConditionVerified": null,
+      "signalVerdict": null,
+      "executionVerdict": null,
       "checks": [
         "初動高安",
         "VWAP",
@@ -33,24 +33,35 @@
         "同業",
         "板",
         "スプレッド"
-      ]
+      ],
+      "status": "watch",
+      "directness": "高",
+      "earningsSensitivity": "一過性中心",
+      "expectationGap": null,
+      "pricedIn": "警戒",
+      "liquidity": "当日未確認"
     },
     {
-      "code": "7590",
-      "name": "タカショー",
-      "category": "Fresh Catalyst",
-      "material": "3Q累計経常70%増益、8-10月赤字縮小（速報）",
-      "risk": "四半期赤字継続、季節性、材料出尽くし",
-      "entry": "初動高値更新、VWAP維持、住宅関連同業比優位",
+      "code": "285A",
+      "name": "キオクシア",
+      "category": "Continuation Momentum",
+      "material": "11/27終値8450、始値7950、出来高218138600",
+      "buyCondition": "メモリ同業・VWAP・8562高値を確認",
+      "rejectCondition": "急騰後の利益確定、過大GU、同業失速",
+      "invalidation": "初動安値割れ又は同業不一致",
+      "preWarningRank": 1,
       "rank": 2,
+      "rankDelta": -1,
       "confidence": "low",
-      "probability": null,
+      "upProbability": null,
       "pts": null,
       "institutionalFlow": null,
-      "rr": null,
       "expectedProfit": null,
-      "plannedLoss": null,
-      "skip": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致",
+      "maxPlannedLoss": null,
+      "rr": null,
+      "entryConditionVerified": null,
+      "signalVerdict": null,
+      "executionVerdict": null,
       "checks": [
         "初動高安",
         "VWAP",
@@ -61,24 +72,35 @@
         "同業",
         "板",
         "スプレッド"
-      ]
+      ],
+      "status": "watch",
+      "directness": "低",
+      "earningsSensitivity": "未定量",
+      "expectationGap": null,
+      "pricedIn": "警戒",
+      "liquidity": "前日出来高確認"
     },
     {
       "code": "6857",
       "name": "アドバンテスト",
       "category": "Continuation Momentum",
-      "material": "前日日経押上げ寄与234.09円",
-      "risk": "前日後場失速、AI懸念、買戻し一巡",
-      "entry": "半導体同業と先物同時上昇、VWAP上、初動高値更新",
+      "material": "11/27終値26585、+7.06%",
+      "buyCondition": "東エレク・ディスコ・先物とVWAP一致",
+      "rejectCondition": "AI買い戻し一巡、金利上昇",
+      "invalidation": "初動安値割れ又は同業不一致",
+      "preWarningRank": 2,
       "rank": 3,
+      "rankDelta": -1,
       "confidence": "low",
-      "probability": null,
+      "upProbability": null,
       "pts": null,
       "institutionalFlow": null,
-      "rr": null,
       "expectedProfit": null,
-      "plannedLoss": null,
-      "skip": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致",
+      "maxPlannedLoss": null,
+      "rr": null,
+      "entryConditionVerified": null,
+      "signalVerdict": null,
+      "executionVerdict": null,
       "checks": [
         "初動高安",
         "VWAP",
@@ -89,24 +111,35 @@
         "同業",
         "板",
         "スプレッド"
-      ]
+      ],
+      "status": "watch",
+      "directness": "低",
+      "earningsSensitivity": "未定量",
+      "expectationGap": null,
+      "pricedIn": "警戒",
+      "liquidity": "当日未確認"
     },
     {
-      "code": "285A",
-      "name": "キオクシアHD",
-      "category": "Continuation Momentum",
-      "material": "前日日経押上げ寄与61.38円",
-      "risk": "急反発の利益確定、AI需要懸念、ギャップ",
-      "entry": "メモリ同業追随、初動高値突破、VWAP維持",
+      "code": "3237",
+      "name": "イントランス",
+      "category": "Theme News provisional",
+      "material": "GPUサーバー5.2億円受注との二次情報、11/27 14時",
+      "buyCondition": "一次IR・採算・板厚・売買代金確認",
+      "rejectCondition": "既出材料、利益寄与不明、流動性不足",
+      "invalidation": "初動安値割れ又は同業不一致",
+      "preWarningRank": 4,
       "rank": 4,
+      "rankDelta": 0,
       "confidence": "low",
-      "probability": null,
+      "upProbability": null,
       "pts": null,
       "institutionalFlow": null,
-      "rr": null,
       "expectedProfit": null,
-      "plannedLoss": null,
-      "skip": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致",
+      "maxPlannedLoss": null,
+      "rr": null,
+      "entryConditionVerified": null,
+      "signalVerdict": null,
+      "executionVerdict": null,
       "checks": [
         "初動高安",
         "VWAP",
@@ -117,246 +150,35 @@
         "同業",
         "板",
         "スプレッド"
-      ]
+      ],
+      "status": "watch",
+      "directness": "受注直接・一次未確認",
+      "earningsSensitivity": "未定量",
+      "expectationGap": null,
+      "pricedIn": "警戒",
+      "liquidity": "当日未確認"
     }
   ],
   "evidenceGap": [
-    "当日7:30原本・テーマsummary・前日close-review・前日活動・人事日次が404",
-    "一次IR、PTS、機関需給、最新先物・為替、個別OHLC・板未確認",
-    "厳密な8:00固定時刻と独立モデル実行は未証明"
+    "7:30原本・テーマsummary・市場情報活動原本404",
+    "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+    "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
+    "独立モデル実行と厳密8:00固定未証明"
   ],
-  "improvements": [
-    {
-      "improvementId": "EXP-20261102-01",
-      "applied": true,
-      "affectedCandidates": [
-        "4450",
-        "7590",
-        "6857",
-        "285A"
-      ],
-      "rankDelta": {
-        "4450": 1,
-        "6857": -2,
-        "7590": 1,
-        "285A": 0
-      },
-      "preWarningRank": [
-        "6857",
-        "4450",
-        "7590",
-        "285A"
-      ],
-      "postWarningRank": [
-        "4450",
-        "7590",
-        "6857",
-        "285A"
-      ],
-      "conditionChanges": "半導体同業・先物一致必須",
-      "reason": "No.23/24 前日後場失速と買戻し一巡を重視",
-      "disposition": "accepted"
-    },
-    {
-      "improvementId": "EXP-20261102-02",
-      "applied": true,
-      "affectedCandidates": [
-        "4450",
-        "7590",
-        "6857",
-        "285A"
-      ],
-      "rankDelta": null,
-      "conditionChanges": "方向と執行可能性を分離",
-      "reason": "実測板・分足なし"
-    },
-    {
-      "improvementId": "EXP-20261102-03",
-      "applied": true,
-      "affectedCandidates": [],
-      "rankDelta": null,
-      "conditionChanges": "古い保有・実績・監視データblocked",
-      "reason": "10/14,10/5,10/2"
-    }
-  ],
-  "models": [
-    {
-      "agentId": 35,
-      "topPick": "4450",
-      "avoidPick": null,
-      "calls": [
-        {
-          "code": "4450",
-          "direction": "UP",
-          "relative": "ABSTAIN",
-          "tradeability": "WATCH",
-          "confidence": "low",
-          "reasonTags": [
-            "salient_news"
-          ],
-          "thesis": "通期経常を一転微増益へ上方修正（速報）",
-          "invalidation": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致"
-        },
-        {
-          "code": "7590",
-          "direction": "UP",
-          "relative": "ABSTAIN",
-          "tradeability": "WATCH",
-          "confidence": "low",
-          "reasonTags": [
-            "salient_news"
-          ],
-          "thesis": "3Q累計経常70%増益、8-10月赤字縮小（速報）",
-          "invalidation": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致"
-        },
-        {
-          "code": "6857",
-          "direction": "UP",
-          "relative": "ABSTAIN",
-          "tradeability": "WATCH",
-          "confidence": "low",
-          "reasonTags": [
-            "momentum"
-          ],
-          "thesis": "前日日経押上げ寄与234.09円",
-          "invalidation": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致"
-        },
-        {
-          "code": "285A",
-          "direction": "UP",
-          "relative": "ABSTAIN",
-          "tradeability": "WATCH",
-          "confidence": "low",
-          "reasonTags": [
-            "momentum"
-          ],
-          "thesis": "前日日経押上げ寄与61.38円",
-          "invalidation": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致"
-        }
-      ]
-    },
-    {
-      "agentId": 36,
-      "topPick": null,
-      "avoidPick": "285A",
-      "calls": [
-        {
-          "code": "4450",
-          "direction": "ABSTAIN",
-          "relative": "ABSTAIN",
-          "tradeability": "WATCH",
-          "confidence": "low",
-          "reasonTags": [
-            "price_action",
-            "liquidity"
-          ],
-          "thesis": "寄り後価格行動と流動性未確認",
-          "invalidation": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致"
-        },
-        {
-          "code": "7590",
-          "direction": "ABSTAIN",
-          "relative": "ABSTAIN",
-          "tradeability": "WATCH",
-          "confidence": "low",
-          "reasonTags": [
-            "price_action",
-            "liquidity"
-          ],
-          "thesis": "寄り後価格行動と流動性未確認",
-          "invalidation": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致"
-        },
-        {
-          "code": "6857",
-          "direction": "ABSTAIN",
-          "relative": "ABSTAIN",
-          "tradeability": "WATCH",
-          "confidence": "low",
-          "reasonTags": [
-            "price_action",
-            "liquidity"
-          ],
-          "thesis": "寄り後価格行動と流動性未確認",
-          "invalidation": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致"
-        },
-        {
-          "code": "285A",
-          "direction": "ABSTAIN",
-          "relative": "ABSTAIN",
-          "tradeability": "WATCH",
-          "confidence": "low",
-          "reasonTags": [
-            "price_action",
-            "liquidity"
-          ],
-          "thesis": "寄り後価格行動と流動性未確認",
-          "invalidation": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致"
-        }
-      ]
-    },
-    {
-      "agentId": 37,
-      "topPick": null,
-      "avoidPick": "285A",
-      "calls": [
-        {
-          "code": "4450",
-          "direction": "ABSTAIN",
-          "relative": "ABSTAIN",
-          "tradeability": "WATCH",
-          "confidence": "low",
-          "reasonTags": [
-            "expectation_gap",
-            "positioning"
-          ],
-          "thesis": "期待差・執行容量未確認",
-          "invalidation": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致"
-        },
-        {
-          "code": "7590",
-          "direction": "ABSTAIN",
-          "relative": "ABSTAIN",
-          "tradeability": "WATCH",
-          "confidence": "low",
-          "reasonTags": [
-            "expectation_gap",
-            "positioning"
-          ],
-          "thesis": "期待差・執行容量未確認",
-          "invalidation": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致"
-        },
-        {
-          "code": "6857",
-          "direction": "ABSTAIN",
-          "relative": "ABSTAIN",
-          "tradeability": "WATCH",
-          "confidence": "low",
-          "reasonTags": [
-            "expectation_gap",
-            "positioning"
-          ],
-          "thesis": "期待差・執行容量未確認",
-          "invalidation": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致"
-        },
-        {
-          "code": "285A",
-          "direction": "ABSTAIN",
-          "relative": "ABSTAIN",
-          "tradeability": "WATCH",
-          "confidence": "low",
-          "reasonTags": [
-            "expectation_gap",
-            "positioning"
-          ],
-          "thesis": "期待差・執行容量未確認",
-          "invalidation": "初動安値割れ、VWAP失速、板薄・過大スプレッド、同業不一致"
-        }
-      ]
-    }
-  ],
+  "market": {
+    "nikkei": 58711.11,
+    "topix": 3815.2,
+    "nasdaqChangePct": 2.31,
+    "cmeReference": 59000
+  },
+  "holdingsBlind": true,
   "sources": [
-    "https://s.kabutan.jp/news/n202611261063/",
-    "https://s.kabutan.jp/news/n202611260984/",
-    "https://s.kabutan.jp/news/n202611260839/"
+    "https://s.kabutan.jp/news/n202611271070/",
+    "https://fx.minkabu.jp/news/385648",
+    "https://minkabu.jp/stock/285A/daily_bar",
+    "https://s.minkabu.jp/stock/6857/news/4673305",
+    "https://alumina-ai.jp/record/2026-11-27/",
+    "https://finance.yahoo.co.jp/quote/5016.T",
+    "https://herokabu.com/news/"
   ]
 }
