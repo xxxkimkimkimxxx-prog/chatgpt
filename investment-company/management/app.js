@@ -7,9 +7,9 @@ const pages = {
   overview: { title: "経営トップ", render: overview },
   organization: { title: "組織図", render: organization },
   cases: { title: "案件管理", render: cases, param: "case" },
-  flow: { title: "エージェント連携", render: flow, param: "case" },
+  flow: { title: "エージェント連携", shortTitle: "連携", render: flow, param: "case" },
   people: { title: "人事管理", render: people, param: "employee" },
-  models: { title: "投資家モデル", render: models },
+  models: { title: "投資家モデル", shortTitle: "モデル比較", render: models },
   committee: { title: "投資委員会", render: committee, param: "case" },
 };
 
@@ -21,7 +21,12 @@ const local = new URLSearchParams(location.search).get("local") === "1";
 const snapshotPath = local ? "./data/snapshot.local.json" : "./data/snapshot.json";
 let snapshot;
 
-const menu = new Map(Object.entries(pages).map(([id, page]) => [id, link(page.title, `#${id}`)]));
+const menu = new Map(Object.entries(pages).map(([id, page]) => [
+  id,
+  el("a", { href: `#${id}` },
+    page.shortTitle ? el("span", { class: "nav-label-full" }, page.title) : page.title,
+    page.shortTitle ? el("span", { class: "nav-label-short" }, page.shortTitle) : null),
+]));
 navigation.replaceChildren(...menu.values());
 
 function render(focus = false) {
