@@ -2440,7 +2440,7 @@
     "training": []
   },
   "models": {
-    "asOf": "2026-11-30",
+    "asOf": "2026-12-01",
     "source": "investment-company/investor-models/methodology.md",
     "eligibleDays": 0,
     "simulationDays": 0,
@@ -2463,6 +2463,10 @@
       },
       {
         "date": "2026-11-30",
+        "reason": "同日の予測と結果の組が不足"
+      },
+      {
+        "date": "2026-12-01",
         "reason": "同日の予測と結果の組が不足"
       }
     ],
@@ -2578,13 +2582,14 @@
       }
     },
     "latestDaytrade": {
-      "date": "2026-11-30",
-      "status": "watch",
+      "date": "2026-12-01",
+      "status": null,
       "evidenceGap": [
-        "7:30原本・テーマsummary・市場情報活動原本404",
-        "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
-        "前日4候補のうちキオクシアのみ始終値補完、執行0/4",
-        "独立モデル実行と厳密8:00固定未証明"
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
       ],
       "source": "stock-dashboard/data/daytrade-latest.json"
     }
@@ -2597,17 +2602,17 @@
     },
     {
       "title": "投資家モデルの比較に必要な証拠",
-      "detail": "5日分を集計から除外。予測の事前固定、独立実行と検証済み株価を確認してください。",
+      "detail": "6日分を集計から除外。予測の事前固定、独立実行と検証済み株価を確認してください。",
       "source": "investment-company/investor-models/methodology.md"
     },
     {
       "title": "既存デイトレ資料の欠損",
-      "detail": "7:30原本・テーマsummary・市場情報活動原本404",
+      "detail": "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
       "source": "stock-dashboard/data/daytrade-latest.json"
     },
     {
       "title": "既存デイトレ資料の欠損",
-      "detail": "一次IR未照合、PTS（JX以外）・機関需給・寄り後実測なし",
+      "detail": "一次IR全文・PTS・機関フロー・コンセンサス未確認",
       "source": "stock-dashboard/data/daytrade-latest.json"
     }
   ]
