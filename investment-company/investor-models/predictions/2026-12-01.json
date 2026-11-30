@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-01",
+  "informationCutoff": "2026-12-01 08:00 JST (target; exact cutoff not independently verified)",
+  "predictionLockedAt": null,
+  "benchmarkEligible": false,
+  "backfilled": false,
+  "independentExecutionVerified": false,
+  "commonCandidateSet": [
+    "146A",
+    "2432",
+    "285A",
+    "5801"
+  ],
+  "modelPredictions": [
+    {
+      "agentId": 35,
+      "topPick": "285A",
+      "avoidPick": null,
+      "predictions": [
+        {
+          "code": "146A",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "salient_news"
+          ],
+          "thesis": "経常66.7→75.2億円、販売価格上振れ",
+          "invalidation": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+        },
+        {
+          "code": "2432",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "salient_news"
+          ],
+          "thesis": "データホライゾン株売却益約75億円を28年3月期見込み",
+          "invalidation": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+        },
+        {
+          "code": "285A",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "momentum"
+          ],
+          "thesis": "前日終値9496、始値8900、米ハイテク高",
+          "invalidation": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+        },
+        {
+          "code": "5801",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "momentum"
+          ],
+          "thesis": "前日終値2033、始値1862、光通信関連の資金流入",
+          "invalidation": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+        }
+      ]
+    },
+    {
+      "agentId": 36,
+      "topPick": "146A",
+      "avoidPick": "5801",
+      "predictions": [
+        {
+          "code": "146A",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "fresh_catalyst",
+            "price_action"
+          ],
+          "thesis": "経常66.7→75.2億円、販売価格上振れ；不動産売却の時期偏重・金利・板薄",
+          "invalidation": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+        },
+        {
+          "code": "2432",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "fresh_catalyst",
+            "price_action"
+          ],
+          "thesis": "データホライゾン株売却益約75億円を28年3月期見込み；一過性・計上時期遠い・既存事業への寄与不明",
+          "invalidation": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+        },
+        {
+          "code": "285A",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "fresh_catalyst",
+            "price_action"
+          ],
+          "thesis": "前日終値9496、始値8900、米ハイテク高；前日12.38%上昇、利益確定・過大GU",
+          "invalidation": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+        },
+        {
+          "code": "5801",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "fresh_catalyst",
+            "price_action"
+          ],
+          "thesis": "前日終値2033、始値1862、光通信関連の資金流入；前日11.58%高、テーマ織込み・受注寄与未確認",
+          "invalidation": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+        }
+      ]
+    },
+    {
+      "agentId": 37,
+      "topPick": null,
+      "avoidPick": null,
+      "predictions": [
+        {
+          "code": "146A",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "expectation_gap",
+            "liquidity"
+          ],
+          "thesis": "コンセンサス・執行容量未確認",
+          "invalidation": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+        },
+        {
+          "code": "2432",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "expectation_gap",
+            "liquidity"
+          ],
+          "thesis": "コンセンサス・執行容量未確認",
+          "invalidation": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+        },
+        {
+          "code": "285A",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "expectation_gap",
+            "liquidity"
+          ],
+          "thesis": "コンセンサス・執行容量未確認",
+          "invalidation": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+        },
+        {
+          "code": "5801",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "expectation_gap",
+            "liquidity"
+          ],
+          "thesis": "コンセンサス・執行容量未確認",
+          "invalidation": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+        }
+      ]
+    }
+  ],
+  "evidenceGap": [
+    "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+    "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+    "寄り後実測なし、全市場網羅未確認",
+    "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+    "モデル独立実行・厳密8時固定未証明"
+  ]
+}
