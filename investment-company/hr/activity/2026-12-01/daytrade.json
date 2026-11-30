@@ -1,0 +1,1079 @@
+{
+  "date": "2026-12-01",
+  "candidates": [
+    {
+      "code": "146A",
+      "name": "コロンビア・ワークス",
+      "category": "Fresh Catalyst",
+      "thesis": "経常66.7→75.2億円、販売価格上振れ",
+      "risk": "不動産売却の時期偏重・金利・板薄",
+      "condition": "初動高値突破、VWAP維持、板厚と不動産同業確認",
+      "rank": 1,
+      "confidence": "low",
+      "upProbability": null,
+      "pts": null,
+      "institutionalFlow": null,
+      "expectationGap": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null,
+      "skip": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+    },
+    {
+      "code": "2432",
+      "name": "DeNA",
+      "category": "Fresh Catalyst",
+      "thesis": "データホライゾン株売却益約75億円を28年3月期見込み",
+      "risk": "一過性・計上時期遠い・既存事業への寄与不明",
+      "condition": "TOPIX比強さ、VWAP維持、初動高値突破",
+      "rank": 2,
+      "confidence": "low",
+      "upProbability": null,
+      "pts": null,
+      "institutionalFlow": null,
+      "expectationGap": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null,
+      "skip": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+    },
+    {
+      "code": "285A",
+      "name": "キオクシア",
+      "category": "Continuation Momentum",
+      "thesis": "前日終値9496、始値8900、米ハイテク高",
+      "risk": "前日12.38%上昇、利益確定・過大GU",
+      "condition": "9520前日高値付近の売り吸収、メモリ同業一致、VWAP維持",
+      "rank": 3,
+      "confidence": "low",
+      "upProbability": null,
+      "pts": null,
+      "institutionalFlow": null,
+      "expectationGap": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null,
+      "skip": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+    },
+    {
+      "code": "5801",
+      "name": "古河電工",
+      "category": "Sector Alignment",
+      "thesis": "前日終値2033、始値1862、光通信関連の資金流入",
+      "risk": "前日11.58%高、テーマ織込み・受注寄与未確認",
+      "condition": "2059前日高値付近の売り吸収、フジクラ等同業一致、VWAP維持",
+      "rank": 4,
+      "confidence": "low",
+      "upProbability": null,
+      "pts": null,
+      "institutionalFlow": null,
+      "expectationGap": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null,
+      "skip": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+    }
+  ],
+  "rankDelta": [
+    {
+      "code": "146A",
+      "preWarningRank": 3,
+      "postWarningRank": 1,
+      "rankDelta": 2
+    },
+    {
+      "code": "2432",
+      "preWarningRank": 4,
+      "postWarningRank": 2,
+      "rankDelta": 2
+    },
+    {
+      "code": "285A",
+      "preWarningRank": 1,
+      "postWarningRank": 3,
+      "rankDelta": -2
+    },
+    {
+      "code": "5801",
+      "preWarningRank": 2,
+      "postWarningRank": 4,
+      "rankDelta": -2
+    }
+  ],
+  "warningDecisions": [
+    {
+      "agentId": 23,
+      "status": "accepted",
+      "reason": "急騰後利益確定",
+      "rankDelta": [
+        {
+          "code": "146A",
+          "preWarningRank": 3,
+          "postWarningRank": 1,
+          "rankDelta": 2
+        },
+        {
+          "code": "2432",
+          "preWarningRank": 4,
+          "postWarningRank": 2,
+          "rankDelta": 2
+        },
+        {
+          "code": "285A",
+          "preWarningRank": 1,
+          "postWarningRank": 3,
+          "rankDelta": -2
+        },
+        {
+          "code": "5801",
+          "preWarningRank": 2,
+          "postWarningRank": 4,
+          "rankDelta": -2
+        }
+      ]
+    },
+    {
+      "agentId": 24,
+      "status": "conditional",
+      "reason": "一過性利益",
+      "conditionChanges": "VWAP・相対強度必須"
+    },
+    {
+      "agentId": 29,
+      "status": "conditional",
+      "reason": "期待差未確認",
+      "conditionChanges": "確率保留"
+    }
+  ],
+  "improvements": [
+    {
+      "improvementId": "EXP-20261102-01",
+      "applied": true,
+      "affectedCandidates": [
+        "146A",
+        "2432",
+        "285A",
+        "5801"
+      ],
+      "rankDelta": [
+        {
+          "code": "146A",
+          "preWarningRank": 3,
+          "postWarningRank": 1,
+          "rankDelta": 2
+        },
+        {
+          "code": "2432",
+          "preWarningRank": 4,
+          "postWarningRank": 2,
+          "rankDelta": 2
+        },
+        {
+          "code": "285A",
+          "preWarningRank": 1,
+          "postWarningRank": 3,
+          "rankDelta": -2
+        },
+        {
+          "code": "5801",
+          "preWarningRank": 2,
+          "postWarningRank": 4,
+          "rankDelta": -2
+        }
+      ],
+      "conditionChanges": "急騰銘柄降格",
+      "reason": "反対意見→順位変更の帰属記録"
+    },
+    {
+      "improvementId": "EXP-20261102-02",
+      "applied": true,
+      "affectedCandidates": [
+        "146A",
+        "2432",
+        "285A",
+        "5801"
+      ],
+      "rankDelta": null,
+      "conditionChanges": "方向と執行分離",
+      "reason": "売買可能性と方向予測の分離"
+    },
+    {
+      "improvementId": "EXP-20261102-03",
+      "applied": true,
+      "affectedCandidates": [
+        "146A",
+        "2432",
+        "285A",
+        "5801"
+      ],
+      "rankDelta": null,
+      "conditionChanges": "古い入力blocked",
+      "reason": "入力データ鮮度ゲート"
+    }
+  ],
+  "evidenceGap": [
+    "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+    "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+    "寄り後実測なし、全市場網羅未確認",
+    "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+    "モデル独立実行・厳密8時固定未証明"
+  ],
+  "sources": [
+    "https://s.kabutan.jp/news/k202611300011/",
+    "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+    "https://s.kabutan.jp/news/n202612010050/",
+    "https://fx.minkabu.jp/news/385800",
+    "https://shisan-note.org/rising-stocks-20261201/"
+  ],
+  "priorReview": {
+    "backfilled": true,
+    "code": "285A",
+    "previousClose": 8450,
+    "open": 8900,
+    "close": 9496,
+    "previousCloseToClose": 0.1237869822485207,
+    "openToClose": 0.06696629213483152,
+    "executionVerdict": "unverified"
+  },
+  "independentExecutionVerified": false,
+  "activitySaveFailure": false,
+  "agents": [
+    {
+      "agentId": 1,
+      "title": "投資委員会議長",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "同一候補で半導体・電線の急騰警告を採用し新規材料優先"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "同一候補で半導体・電線の急騰警告を採用し新規材料優先",
+      "candidatesPromoted": [
+        "146A",
+        "2432"
+      ],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 2,
+      "title": "投資方針・コンプライアンス担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "古い保有データblocked、注文なし"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "古い保有データblocked、注文なし",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 3,
+      "title": "データ検証責任者",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "前日キオクシア始終値を二次情報で補完、実約定不明"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "前日キオクシア始終値を二次情報で補完、実約定不明",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": true
+    },
+    {
+      "agentId": 4,
+      "title": "グローバルマクロ担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "米株高と先物弱さの不一致"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "米株高と先物弱さの不一致",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 5,
+      "title": "金利・為替・商品担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "5:12米10年4.928%、金利感応度警戒"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "5:12米10年4.928%、金利感応度警戒",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 6,
+      "title": "米国株・AI担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "米ハイテク高を確認"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "米ハイテク高を確認",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 7,
+      "title": "日本市場・セクター担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "前日半導体反発、同業一致条件"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "前日半導体反発、同業一致条件",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 8,
+      "title": "TDnet・IR・イベント担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "146Aと2432の開示速報抽出"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "146Aと2432の開示速報抽出",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 9,
+      "title": "スクリーニング・PTS担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "PTS未取得"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "PTS未取得",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 15,
+      "title": "デイトレ・価格行動担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "初動高安とVWAP条件設定"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "初動高安とVWAP条件設定",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 16,
+      "title": "出来高・需給・板担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "板厚・スプレッド確認を必須化"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "板厚・スプレッド確認を必須化",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 18,
+      "title": "執行設計担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "条件成立前の注文なし"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "条件成立前の注文なし",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 20,
+      "title": "ポジション・RR担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "RR未算定、価格確定後計算"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "RR未算定、価格確定後計算",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 21,
+      "title": "イベント・ストレス担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "金利・ギャップストレス"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "金利・ギャップストレス",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 22,
+      "title": "流動性・ギャップ担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "TOB3628は寄らない可能性で除外"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "TOB3628は寄らない可能性で除外",
+      "candidatesPromoted": [],
+      "candidatesRejected": [
+        "3628"
+      ],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 23,
+      "title": "空売りファンド担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "急騰後の利益確定警告"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "急騰後の利益確定警告",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 24,
+      "title": "前提破壊担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "DeNA一過性利益の警告"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "DeNA一過性利益の警告",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 25,
+      "title": "失敗パターン担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "追随買い失敗パターン警戒"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "追随買い失敗パターン警戒",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 28,
+      "title": "機関投資家需給担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "機関フロー未取得"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "機関フロー未取得",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 29,
+      "title": "決算期待値担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "コンセンサス未取得、上方修正と期待差を区別"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "コンセンサス未取得、上方修正と期待差を区別",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 32,
+      "title": "ニュース・技術トレンド発掘担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "光通信テーマ抽出"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "光通信テーマ抽出",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 33,
+      "title": "テーマ・バリューチェーンマッピング担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "電線・メモリの同業確認"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "電線・メモリの同業確認",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 34,
+      "title": "テーマ実需・収益感応度検証担当",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "一次IR未確認のためTheme News正式採用なし"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "一次IR未確認のためTheme News正式採用なし",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 35,
+      "title": "初心者投資家モデル",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "ニュース・勢いの役割別見解"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "ニュース・勢いの役割別見解",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 36,
+      "title": "玄人個人投資家モデル",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "新規材料優先の役割別見解"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "新規材料優先の役割別見解",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 37,
+      "title": "機関投資家モデル",
+      "taskPerformed": "役割別分析（独立実行未確認）",
+      "keyFindings": [
+        "期待差不足で方向保留"
+      ],
+      "novelContribution": null,
+      "decisionImpact": "期待差不足で方向保留",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
+        "一次IR全文・PTS・機関フロー・コンセンサス未確認",
+        "寄り後実測なし、全市場網羅未確認",
+        "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
+        "モデル独立実行・厳密8時固定未証明"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/k202611300011/",
+        "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
+        "https://s.kabutan.jp/news/n202612010050/",
+        "https://fx.minkabu.jp/news/385800",
+        "https://shisan-note.org/rising-stocks-20261201/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    }
+  ]
+}
