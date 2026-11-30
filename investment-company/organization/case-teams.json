@@ -1,0 +1,32 @@
+{
+  "marketIntelligence": {
+    "default":     {"analysis": [4, 7, 8], "dataReview": [3]},
+    "crossMarket": {"analysis": [4, 5, 6], "dataReview": [3]},
+    "flows":       {"analysis": [9, 28, 30], "dataReview": [3]},
+    "theme":       {"analysis": [32], "mapping": [33], "verification": [34], "dataReview": [3]}
+  },
+  "daytrade": {
+    "default":   {"analysis": [8, 15, 16], "risk": [20, 24], "committee": [1]},
+    "earnings":  {"analysis": [8, 15, 29], "risk": [21, 24], "committee": [1]},
+    "liquidity": {"analysis": [9, 16, 18], "risk": [22, 25], "committee": [1]},
+    "bearCase":  {"analysis": [8, 15, 16], "risk": [21, 23], "committee": [1]},
+    "theme":     {"analysis": [32], "mapping": [33], "verification": [34], "risk": [21, 24], "committee": [1]}
+  },
+  "swing": {
+    "default":   {"analysis": [12, 17, 18], "risk": [20, 24], "committee": [1]},
+    "flows":     {"analysis": [9, 17, 28], "risk": [22, 25], "committee": [1]},
+    "portfolio": {"analysis": [7, 17, 28], "risk": [19, 24], "committee": [1]}
+  },
+  "longterm": {
+    "default":   {"analysis": [10, 12, 14], "risk": [21, 24], "committee": [1]},
+    "financial": {"analysis": [10, 11, 14], "risk": [20, 24], "committee": [1]},
+    "strategy":  {"analysis": [12, 13, 34], "risk": [21, 24], "committee": [1]},
+    "portfolio": {"analysis": [10, 13, 14], "risk": [19, 24], "committee": [1]}
+  },
+  "performanceReview": {
+    "default": {"analysis": [3, 26, 27], "evaluation": [2, 31], "committee": [1]}
+  },
+  "investorModelBenchmark": {
+    "default": {"analysis": [35, 36, 37], "risk": [20, 24], "committee": [1]}
+  }
+}
