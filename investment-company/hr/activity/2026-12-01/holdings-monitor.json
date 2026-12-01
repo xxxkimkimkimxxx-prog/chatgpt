@@ -118,6 +118,134 @@
         "https://s.kabutan.jp/stocks/8518/",
         "https://s.kabutan.jp/stocks/2926/"
       ]
+    },
+    {
+      "time": "2026-12-01T12:03:35+09:00",
+      "holdingsAsOf": "2026-10-14",
+      "holdingsSha": "14d004cb383a6088813bed3fca7f396cc4dc8059",
+      "rows": [
+        {
+          "code": "2926",
+          "quantity": 1000,
+          "cost": 119,
+          "price": 103,
+          "time": "11:30",
+          "volume": 75300,
+          "turnover": 8000000,
+          "vwap": 102.07,
+          "support": 101,
+          "resistance": 103,
+          "decision": "見送り",
+          "reason": "低流動性・約定10回",
+          "pnl": -16000
+        },
+        {
+          "code": "4597",
+          "quantity": 3000,
+          "cost": 28.66,
+          "price": 28,
+          "time": "11:29",
+          "volume": 47917500,
+          "turnover": 1295000000,
+          "vwap": 27.03,
+          "support": 27,
+          "resistance": 28,
+          "decision": "見送り",
+          "reason": "28円突破未確認",
+          "pnl": -1980
+        },
+        {
+          "code": "5016",
+          "quantity": 200,
+          "cost": 3696,
+          "price": 2103.5,
+          "time": "11:30",
+          "volume": 11354800,
+          "turnover": 23527000000,
+          "vwap": 2071.95,
+          "support": 2008.5,
+          "resistance": 2121.5,
+          "decision": "候補",
+          "reason": "VWAP回復、信用残直近悪化",
+          "pnl": -318500
+        },
+        {
+          "code": "5027",
+          "quantity": 600,
+          "cost": 811.66,
+          "price": 609,
+          "time": "11:30",
+          "volume": 110800,
+          "turnover": 66000000,
+          "vwap": 597.36,
+          "support": 583,
+          "resistance": 613,
+          "decision": "候補",
+          "reason": "604回復、VWAP上、613未突破",
+          "pnl": -121596
+        },
+        {
+          "code": "8518",
+          "quantity": 200,
+          "cost": 162,
+          "price": 114,
+          "time": "11:30",
+          "volume": 15700,
+          "turnover": 2000000,
+          "vwap": 113.16,
+          "support": 112,
+          "resistance": 115,
+          "decision": "見送り",
+          "reason": "低流動性・高値未突破",
+          "pnl": -9600
+        },
+        {
+          "code": "9432",
+          "quantity": 200,
+          "cost": 176.8,
+          "price": 167.6,
+          "time": "11:30",
+          "volume": 64312500,
+          "turnover": 10798000000,
+          "vwap": 167.9,
+          "support": 167,
+          "resistance": 169.3,
+          "decision": "見送り",
+          "reason": "VWAP下",
+          "pnl": -1840
+        }
+      ],
+      "total": -469516,
+      "delta": 11240,
+      "previousAuditMissing": false,
+      "jx": {
+        "state": "一巡兆候",
+        "creditDate": "2026-11-27",
+        "publicationDate": null,
+        "buy": 13822000,
+        "sell": 859600,
+        "ratio": 16.08,
+        "buyChange": 55100,
+        "sellChange": -61200,
+        "high": 2121.5,
+        "low": 2008.5,
+        "reason": "2100回復、VWAP上、信用残据え置き、相対強度未更新",
+        "stateChanged": false
+      },
+      "limitations": [
+        "信用残公表日未確認",
+        "機関空売り変化・同業相対強度未更新",
+        "売買代金百万円丸め"
+      ],
+      "sources": [
+        "https://s.kabutan.jp/stocks/2926/",
+        "https://s.kabutan.jp/stocks/4597/",
+        "https://s.kabutan.jp/stocks/5016/",
+        "https://s.kabutan.jp/stocks/5027/",
+        "https://s.kabutan.jp/stocks/8518/",
+        "https://s.kabutan.jp/stocks/9432/",
+        "https://jpxshort.net/stockdetail/5016"
+      ]
     }
   ]
 }
