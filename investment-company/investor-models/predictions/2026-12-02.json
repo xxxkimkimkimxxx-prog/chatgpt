@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-02",
+  "informationCutoff": "2026-12-02T08:00:00+09:00 (資料の公表時刻基準、全資料の時刻は未検証)",
+  "predictionLockedAt": null,
+  "benchmarkEligible": false,
+  "backfilled": false,
+  "commonCandidateSet": [
+    "6857",
+    "5801",
+    "4062",
+    "146A"
+  ],
+  "evidenceGap": [
+    "当日市場情報原本・テーマsummary・前日close-review 404",
+    "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+    "保有10/14、実績10/5、監視10/2でblocked",
+    "独立モデル実行証明なし、厳密8時固定証明なし",
+    "新規IR一次情報未確認"
+  ],
+  "modelPredictions": [
+    {
+      "agentId": 35,
+      "topPick": "6857",
+      "avoidPick": "146A",
+      "predictions": [
+        {
+          "code": "6857",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "momentum"
+          ],
+          "thesis": "夜間PTS +2.76%、先物高",
+          "invalidation": "PTS先行の過大GU、半導体反落、初動安値割れ・VWAP回復不能"
+        },
+        {
+          "code": "5801",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "momentum"
+          ],
+          "thesis": "前日+4.28%、高値2172、出来高5974万株（二次情報）",
+          "invalidation": "連騰・受注寄与未確認、初動安値割れ・VWAP回復不能"
+        },
+        {
+          "code": "4062",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "momentum"
+          ],
+          "thesis": "前日+5.50%（二次情報）",
+          "invalidation": "テーマ織込み・指数反落、初動安値割れ・VWAP回復不能"
+        },
+        {
+          "code": "146A",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "NO_TRADE",
+          "confidence": "low",
+          "reasonTags": [
+            "momentum"
+          ],
+          "thesis": "前日始値3100→終値2975、上方修正後の反落",
+          "invalidation": "寄り天再発・金利・売却時期依存、初動安値割れ・VWAP回復不能"
+        }
+      ]
+    },
+    {
+      "agentId": 36,
+      "topPick": null,
+      "avoidPick": null,
+      "predictions": [
+        {
+          "code": "6857",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "price_action",
+            "supply_demand"
+          ],
+          "thesis": "寄り後の価格行動とRR未確定",
+          "invalidation": "PTS先行の過大GU、半導体反落、初動安値割れ・VWAP回復不能"
+        },
+        {
+          "code": "5801",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "price_action",
+            "supply_demand"
+          ],
+          "thesis": "寄り後の価格行動とRR未確定",
+          "invalidation": "連騰・受注寄与未確認、初動安値割れ・VWAP回復不能"
+        },
+        {
+          "code": "4062",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "price_action",
+            "supply_demand"
+          ],
+          "thesis": "寄り後の価格行動とRR未確定",
+          "invalidation": "テーマ織込み・指数反落、初動安値割れ・VWAP回復不能"
+        },
+        {
+          "code": "146A",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "NO_TRADE",
+          "confidence": "low",
+          "reasonTags": [
+            "price_action",
+            "supply_demand"
+          ],
+          "thesis": "寄り後の価格行動とRR未確定",
+          "invalidation": "寄り天再発・金利・売却時期依存、初動安値割れ・VWAP回復不能"
+        }
+      ]
+    },
+    {
+      "agentId": 37,
+      "topPick": null,
+      "avoidPick": null,
+      "predictions": [
+        {
+          "code": "6857",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "liquidity",
+            "expectation_gap"
+          ],
+          "thesis": "期待差・ポジショニング未取得",
+          "invalidation": "PTS先行の過大GU、半導体反落、初動安値割れ・VWAP回復不能"
+        },
+        {
+          "code": "5801",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "liquidity",
+            "expectation_gap"
+          ],
+          "thesis": "期待差・ポジショニング未取得",
+          "invalidation": "連騰・受注寄与未確認、初動安値割れ・VWAP回復不能"
+        },
+        {
+          "code": "4062",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "liquidity",
+            "expectation_gap"
+          ],
+          "thesis": "期待差・ポジショニング未取得",
+          "invalidation": "テーマ織込み・指数反落、初動安値割れ・VWAP回復不能"
+        },
+        {
+          "code": "146A",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "NO_TRADE",
+          "confidence": "low",
+          "reasonTags": [
+            "liquidity",
+            "expectation_gap"
+          ],
+          "thesis": "期待差・ポジショニング未取得",
+          "invalidation": "寄り天再発・金利・売却時期依存、初動安値割れ・VWAP回復不能"
+        }
+      ]
+    }
+  ]
+}
