@@ -1,0 +1,1004 @@
+{
+  "date": "2026-12-02",
+  "candidates": [
+    {
+      "rank": 1,
+      "code": "6857",
+      "name": "アドバンテスト",
+      "category": "Sector Alignment",
+      "previousClose": 28060,
+      "pts": 28834,
+      "thesis": "夜間PTS +2.76%、先物高",
+      "condition": "東エレク・ディスコ一致、初動高値突破、VWAP維持、出来高・売買代金増、指数先物一致、板厚・スプレッド確認",
+      "skip": "PTS先行の過大GU、半導体反落、初動安値割れ・VWAP回復不能",
+      "confidence": "low",
+      "upProbability": null,
+      "expectationGap": null,
+      "institutionalFlow": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null
+    },
+    {
+      "rank": 2,
+      "code": "5801",
+      "name": "古河電工",
+      "category": "Continuation Momentum",
+      "previousClose": 2120,
+      "pts": null,
+      "thesis": "前日+4.28%、高値2172、出来高5974万株（二次情報）",
+      "condition": "フジクラ一致、2172の売り吸収、VWAP維持、出来高・売買代金増、指数先物一致、板厚・スプレッド確認",
+      "skip": "連騰・受注寄与未確認、初動安値割れ・VWAP回復不能",
+      "confidence": "low",
+      "upProbability": null,
+      "expectationGap": null,
+      "institutionalFlow": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null
+    },
+    {
+      "rank": 3,
+      "code": "4062",
+      "name": "イビデン",
+      "category": "Sector Alignment",
+      "previousClose": null,
+      "pts": null,
+      "thesis": "前日+5.50%（二次情報）",
+      "condition": "半導体基板同業一致、初動高値突破、VWAP維持、出来高・売買代金増、指数先物一致、板厚・スプレッド確認",
+      "skip": "テーマ織込み・指数反落、初動安値割れ・VWAP回復不能",
+      "confidence": "low",
+      "upProbability": null,
+      "expectationGap": null,
+      "institutionalFlow": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null
+    },
+    {
+      "rank": 4,
+      "code": "146A",
+      "name": "コロンビア・ワークス",
+      "category": "Continuation Momentum",
+      "previousClose": 2975,
+      "pts": null,
+      "thesis": "前日始値3100→終値2975、上方修正後の反落",
+      "condition": "3105回復、同業一致、板厚確認、VWAP維持、出来高・売買代金増、指数先物一致、板厚・スプレッド確認",
+      "skip": "寄り天再発・金利・売却時期依存、初動安値割れ・VWAP回復不能",
+      "confidence": "low",
+      "upProbability": null,
+      "expectationGap": null,
+      "institutionalFlow": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null
+    }
+  ],
+  "evidenceGap": [
+    "当日市場情報原本・テーマsummary・前日close-review 404",
+    "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+    "保有10/14、実績10/5、監視10/2でblocked",
+    "独立モデル実行証明なし、厳密8時固定証明なし",
+    "新規IR一次情報未確認"
+  ],
+  "sources": [
+    "https://s.kabutan.jp/news/n202612020132/",
+    "https://finance.yahoo.co.jp/quote/6857.T/forum",
+    "https://shisan-note.org/rising-stocks-20261202/",
+    "https://nikkeiyosoku.com/stock/chart/146A/",
+    "https://finance.matsui.co.jp/stock/146A/chart/index",
+    "https://s.kabutan.jp/news/n202612011071/"
+  ],
+  "holdingsAsOf": "2026-10-14 21:47 JST",
+  "performanceAsOf": "2026-10-05 19:32 JST",
+  "watchlistAsOf": "2026-10-02 07:32 JST",
+  "previousReview": {
+    "backfilled": true,
+    "code": "146A",
+    "open": 3100,
+    "close": 2975,
+    "openToClose": -4.032258,
+    "firstTrade": "09:12",
+    "executionVerified": false
+  },
+  "rankDelta": [
+    {
+      "code": "6857",
+      "preWarningRank": 1,
+      "postWarningRank": 1,
+      "rankDelta": 0
+    },
+    {
+      "code": "5801",
+      "preWarningRank": 2,
+      "postWarningRank": 2,
+      "rankDelta": 0
+    },
+    {
+      "code": "4062",
+      "preWarningRank": 4,
+      "postWarningRank": 3,
+      "rankDelta": 1
+    },
+    {
+      "code": "146A",
+      "preWarningRank": 3,
+      "postWarningRank": 4,
+      "rankDelta": -1
+    }
+  ],
+  "finalDecisionMaker": "user",
+  "activitySaveFailure": false,
+  "executionMode": "role-based analysis, not independent agents",
+  "opposition": [
+    {
+      "agentId": 23,
+      "status": "accepted",
+      "code": "146A",
+      "rankDelta": -1,
+      "reason": "前日始値比-4.03%、初値9:12",
+      "conditionChanges": "3105回復・板確認まで見送り"
+    },
+    {
+      "agentId": 29,
+      "status": "conditional",
+      "rankDelta": 0,
+      "reason": "期待差未取得",
+      "conditionChanges": "確率保留"
+    }
+  ],
+  "improvements": [
+    {
+      "improvementId": "EXP-20261102-01",
+      "applied": true,
+      "affectedCandidates": [
+        "6857",
+        "5801",
+        "4062",
+        "146A"
+      ],
+      "rankDelta": [
+        {
+          "code": "6857",
+          "preWarningRank": 1,
+          "postWarningRank": 1,
+          "rankDelta": 0
+        },
+        {
+          "code": "5801",
+          "preWarningRank": 2,
+          "postWarningRank": 2,
+          "rankDelta": 0
+        },
+        {
+          "code": "4062",
+          "preWarningRank": 4,
+          "postWarningRank": 3,
+          "rankDelta": 1
+        },
+        {
+          "code": "146A",
+          "preWarningRank": 3,
+          "postWarningRank": 4,
+          "rankDelta": -1
+        }
+      ],
+      "conditionChanges": "反対意見の帰属",
+      "reason": "現時点の証拠に限定"
+    },
+    {
+      "improvementId": "EXP-20261102-02",
+      "applied": true,
+      "affectedCandidates": [
+        "6857",
+        "5801",
+        "4062",
+        "146A"
+      ],
+      "rankDelta": [],
+      "conditionChanges": "始値比と約定分離",
+      "reason": "現時点の証拠に限定"
+    },
+    {
+      "improvementId": "EXP-20261102-03",
+      "applied": true,
+      "affectedCandidates": [
+        "6857",
+        "5801",
+        "4062",
+        "146A"
+      ],
+      "rankDelta": [],
+      "conditionChanges": "古い入力blocked",
+      "reason": "現時点の証拠に限定"
+    }
+  ],
+  "agents": [
+    {
+      "agentId": 1,
+      "title": "投資委員会議長",
+      "taskPerformed": "146Aを寄り天証拠で降格、No.23の警告採用",
+      "keyFindings": [
+        "146Aを寄り天証拠で降格、No.23の警告採用"
+      ],
+      "novelContribution": "146Aを寄り天証拠で降格、No.23の警告採用",
+      "decisionImpact": "146Aを寄り天証拠で降格、No.23の警告採用",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 2,
+      "title": "投資方針・コンプライアンス担当",
+      "taskPerformed": "買値断定・実約定推定を禁止",
+      "keyFindings": [
+        "買値断定・実約定推定を禁止"
+      ],
+      "novelContribution": "買値断定・実約定推定を禁止",
+      "decisionImpact": "買値断定・実約定推定を禁止",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 3,
+      "title": "データ検証責任者",
+      "taskPerformed": "146A始終値と9:12初値を照合",
+      "keyFindings": [
+        "146A始終値と9:12初値を照合"
+      ],
+      "novelContribution": "146A始終値と9:12初値を照合",
+      "decisionImpact": "146A始終値と9:12初値を照合",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": true
+    },
+    {
+      "agentId": 4,
+      "title": "グローバルマクロ担当",
+      "taskPerformed": "独自成果未確認",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 5,
+      "title": "金利・為替・商品担当",
+      "taskPerformed": "独自成果未確認",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 6,
+      "title": "米国株・AI担当",
+      "taskPerformed": "独自成果未確認",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 7,
+      "title": "日本市場・セクター担当",
+      "taskPerformed": "先物上昇と現物4連騰を確認",
+      "keyFindings": [
+        "先物上昇と現物4連騰を確認"
+      ],
+      "novelContribution": "先物上昇と現物4連騰を確認",
+      "decisionImpact": "先物上昇と現物4連騰を確認",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 8,
+      "title": "TDnet・IR・イベント担当",
+      "taskPerformed": "独自成果未確認",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 9,
+      "title": "スクリーニング・PTS担当",
+      "taskPerformed": "6857 PTS確認、数量不明",
+      "keyFindings": [
+        "6857 PTS確認、数量不明"
+      ],
+      "novelContribution": "6857 PTS確認、数量不明",
+      "decisionImpact": "6857 PTS確認、数量不明",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 15,
+      "title": "デイトレ・価格行動担当",
+      "taskPerformed": "初動高安・VWAP条件",
+      "keyFindings": [
+        "初動高安・VWAP条件"
+      ],
+      "novelContribution": "初動高安・VWAP条件",
+      "decisionImpact": "初動高安・VWAP条件",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 16,
+      "title": "出来高・需給・板担当",
+      "taskPerformed": "板とスプレッド条件",
+      "keyFindings": [
+        "板とスプレッド条件"
+      ],
+      "novelContribution": "板とスプレッド条件",
+      "decisionImpact": "板とスプレッド条件",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 18,
+      "title": "執行設計担当",
+      "taskPerformed": "約定可能性未確認",
+      "keyFindings": [
+        "約定可能性未確認"
+      ],
+      "novelContribution": "約定可能性未確認",
+      "decisionImpact": "約定可能性未確認",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 20,
+      "title": "ポジション・RR担当",
+      "taskPerformed": "過大GU回避",
+      "keyFindings": [
+        "過大GU回避"
+      ],
+      "novelContribution": "過大GU回避",
+      "decisionImpact": "過大GU回避",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 21,
+      "title": "イベント・ストレス担当",
+      "taskPerformed": "初動安値割れ撤退",
+      "keyFindings": [
+        "初動安値割れ撤退"
+      ],
+      "novelContribution": "初動安値割れ撤退",
+      "decisionImpact": "初動安値割れ撤退",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 22,
+      "title": "流動性・ギャップ担当",
+      "taskPerformed": "RR未確定、損失上限保証なし",
+      "keyFindings": [
+        "RR未確定、損失上限保証なし"
+      ],
+      "novelContribution": "RR未確定、損失上限保証なし",
+      "decisionImpact": "RR未確定、損失上限保証なし",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 23,
+      "title": "空売りファンド担当",
+      "taskPerformed": "146A寄り天再発を警告",
+      "keyFindings": [
+        "146A寄り天再発を警告"
+      ],
+      "novelContribution": "146A寄り天再発を警告",
+      "decisionImpact": "146A寄り天再発を警告",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 24,
+      "title": "前提破壊担当",
+      "taskPerformed": "新規利益寄与未確認",
+      "keyFindings": [
+        "新規利益寄与未確認"
+      ],
+      "novelContribution": "新規利益寄与未確認",
+      "decisionImpact": "新規利益寄与未確認",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 25,
+      "title": "失敗パターン担当",
+      "taskPerformed": "半導体連騰の出尽くし警戒",
+      "keyFindings": [
+        "半導体連騰の出尽くし警戒"
+      ],
+      "novelContribution": "半導体連騰の出尽くし警戒",
+      "decisionImpact": "半導体連騰の出尽くし警戒",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 28,
+      "title": "機関投資家需給担当",
+      "taskPerformed": "独自成果未確認",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 29,
+      "title": "決算期待値担当",
+      "taskPerformed": "期待差未取得、確率保留",
+      "keyFindings": [
+        "期待差未取得、確率保留"
+      ],
+      "novelContribution": "期待差未取得、確率保留",
+      "decisionImpact": "期待差未取得、確率保留",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 32,
+      "title": "ニュース・技術トレンド発掘担当",
+      "taskPerformed": "独自成果未確認",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 33,
+      "title": "テーマ・バリューチェーンマッピング担当",
+      "taskPerformed": "独自成果未確認",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 34,
+      "title": "テーマ実需・収益感応度検証担当",
+      "taskPerformed": "独自成果未確認",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 35,
+      "title": "初心者投資家モデル",
+      "taskPerformed": "モメンタム仮説",
+      "keyFindings": [
+        "モメンタム仮説"
+      ],
+      "novelContribution": "モメンタム仮説",
+      "decisionImpact": "モメンタム仮説",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 36,
+      "title": "玄人個人投資家モデル",
+      "taskPerformed": "価格行動待ち",
+      "keyFindings": [
+        "価格行動待ち"
+      ],
+      "novelContribution": "価格行動待ち",
+      "decisionImpact": "価格行動待ち",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 37,
+      "title": "機関投資家モデル",
+      "taskPerformed": "期待差・執行容量不足",
+      "keyFindings": [
+        "期待差・執行容量不足"
+      ],
+      "novelContribution": "期待差・執行容量不足",
+      "decisionImpact": "期待差・執行容量不足",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+        "保有10/14、実績10/5、監視10/2でblocked",
+        "独立モデル実行証明なし、厳密8時固定証明なし",
+        "新規IR一次情報未確認"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612020132/",
+        "https://finance.yahoo.co.jp/quote/6857.T/forum",
+        "https://shisan-note.org/rising-stocks-20261202/",
+        "https://nikkeiyosoku.com/stock/chart/146A/",
+        "https://finance.matsui.co.jp/stock/146A/chart/index",
+        "https://s.kabutan.jp/news/n202612011071/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    }
+  ]
+}
