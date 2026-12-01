@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "caseId": "lean-flow-evidence-2026-12-01",
+  "caseType": "historical_rehearsal",
+  "assignment": {
+    "caseType": "marketIntelligence",
+    "focus": "flows"
+  },
+  "sourceRevision": "b159ef7d9cd6c0394adc601769263e5e8bc818dd",
+  "staffing": {
+    "requiredWork": [
+      "investment_28"
+    ],
+    "employeeCount": 2,
+    "baselineEmployeeCount": 4
+  },
+  "input": {
+    "source": "investment-company/hr/activity/2026-12-01/daytrade.json",
+    "section": "No.28 activity and evidence gaps",
+    "informationCutoff": null
+  },
+  "runtime": {
+    "provider": "Codex",
+    "activation": "native_subagents_with_explicit_role_instructions",
+    "customProfilesLoaded": false,
+    "nativeIdentifier": "task path",
+    "clock": "coordinator_observation_utc",
+    "platformStartEndAvailable": false
+  },
+  "benchmarkEligible": false,
+  "orderPlaced": false,
+  "outcome": {
+    "stage": "research",
+    "status": "evidence_required",
+    "topic": "機関投資家フローの証拠確認・2名編成試験",
+    "reason": "機関フローの根拠が不足しているため採用保留。一次分析No.28とデータ確認No.3の2名で確認が完了した。"
+  },
+  "runs": [
+    {
+      "caseId": "lean-flow-evidence-2026-12-01",
+      "employeeId": 28,
+      "runId": "lean-flow-evidence-2026-12-01-28",
+      "nativeTask": "/root/lean_flow_28",
+      "stage": "analysis",
+      "assignedTask": "機関投資家の売買を判断に使えるか確認",
+      "launchObservedFrom": "2026-12-01T13:57:06Z",
+      "completionObservedAt": "2026-12-01T13:58:06Z",
+      "status": "completed",
+      "error": null,
+      "reportsTo": "case_owner",
+      "upstreamRunIds": [],
+      "sources": [
+        "investment-company/hr/activity/2026-12-01/daytrade.json"
+      ],
+      "artifact": {
+        "summary": "資料のNo.28欄は機関フロー未取得。取引高と売買代金から機関投資家の売買方向や差引額は特定できない。銘柄、集計期間、投資主体区分、買越・売越額と出所、公表・取得時刻が確認できるまで機関フローを判断材料に採用しない。"
+      }
+    },
+    {
+      "caseId": "lean-flow-evidence-2026-12-01",
+      "employeeId": 3,
+      "runId": "lean-flow-evidence-2026-12-01-3",
+      "nativeTask": "/root/lean_flow_03",
+      "stage": "dataReview",
+      "assignedTask": "分析結果の証拠、判断への影響、追加担当の必要性を確認",
+      "launchObservedFrom": "2026-12-01T13:58:06Z",
+      "completionObservedAt": "2026-12-01T13:59:25Z",
+      "status": "completed",
+      "error": null,
+      "reportsTo": "case_owner",
+      "upstreamRunIds": [
+        "lean-flow-evidence-2026-12-01-28"
+      ],
+      "sources": [
+        "investment-company/hr/activity/2026-12-01/daytrade.json"
+      ],
+      "artifact": {
+        "summary": "取引高と売買代金は市場全体の活発さの指標。主体別の売買方向・差引額と寄り後実測がなく判断は保留。元の日次記録の独立実行は未検証。必要な原資料との照合はNo.3が担当でき、この案件に追加の役割は不要。"
+      }
+    }
+  ]
+}

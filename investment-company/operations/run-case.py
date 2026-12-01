@@ -55,9 +55,8 @@ def prepare_case(packet):
     staff = runpy.run_path(str(COMPANY / "organization/staff.py"))
     employees, committees = staff["load_organization"]()
     teams = staff["read_json"](COMPANY / "organization/case-teams.json")
-    case_type, focus = packet["caseType"], packet.get("focus", "default")
-    require(case_type in teams and focus in teams[case_type], "Unknown case type or focus")
-    plan = staff["make_plan"](employees, committees, teams, case_type, focus)
+    case_type = packet["caseType"]
+    plan = staff["select_plan"](employees, committees, teams, case_type, focus=packet.get("focus"), required_work=packet.get("requiredWork"))
     if case_type == "investorModelBenchmark":
         codes = packet.get("candidateCodes")
         require(isinstance(codes, list) and 3 <= len(codes) <= 5
@@ -100,6 +99,16 @@ def prepare_case(packet):
             require(targets is None or set(targets) <= {1, 2, 31}, "Evaluations are restricted to assigned HR reviewers")
             if subject == 31:
                 require(targets is None or set(targets) <= {1, 2}, "No.31 may not receive their own evaluation")
+    if "requiredWork" in plan:
+        for phase in plan["stages"]:
+            for task in phase["tasks"]:
+                assigned = assigned_evidence(evidence, task)
+                if phase["stage"] == "analysis":
+                    require(any(item["type"] != "researchPolicy" for item in assigned),
+                            f"No usable case evidence for {task['codexRole']}")
+                if task["holdingsAllowed"]:
+                    require(any(item["type"] == "portfolioHoldings" for item in assigned),
+                            "Portfolio review requires holdings evidence for investment_19")
     return plan
 
 
@@ -315,6 +324,8 @@ def execute_case(directory, packet, plan):
         },
         "orderPlaced": False, "userApproval": "pending", "runs": runs,
     }
+    if "requiredWork" in plan:
+        summary["requiredWork"] = plan["requiredWork"]
     if packet["caseType"] == "investorModelBenchmark":
         summary["candidateCodes"] = packet["candidateCodes"]
     if completed:

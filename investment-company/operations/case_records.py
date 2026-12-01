@@ -143,13 +143,12 @@ def normalize_run(company, row, plan_task, stage):
     }
 
 
-def case_plan(company, case_type, focus):
+def case_plan(company, case_type, focus, required_work=None):
     organization = company / "organization"
     staff = runpy.run_path(str(organization / "staff.py"))
     employees, committees = staff["load_organization"]()
     teams = read_json(organization / "case-teams.json")
-    require(case_type in teams and focus in teams[case_type], f"Unknown case type or focus: {case_type}/{focus}")
-    return staff["make_plan"](employees, committees, teams, case_type, focus)
+    return staff["select_plan"](employees, committees, teams, case_type, focus=focus, required_work=required_work)
 
 
 def run_start(run):
@@ -169,10 +168,12 @@ def normalize_record(company, packet, *, plan=None):
     require_text(packet["title"], "title")
     require_text(packet["owner"], "owner")
     source_ref(company, packet["source"])
-    case_type, focus = packet["caseType"], packet.get("focus", "default")
+    case_type, focus = packet["caseType"], packet.get("focus")
+    required_work = packet.get("requiredWork")
     if plan is None:
-        plan = case_plan(company, case_type, focus)
-    require(case_type == plan["caseType"] and focus == plan["focus"], "A recorded assignment cannot change")
+        plan = case_plan(company, case_type, focus, required_work)
+    require(case_type == plan["caseType"] and (focus is None or focus == plan["focus"])
+            and required_work == plan.get("requiredWork"), "A recorded assignment cannot change")
     assignments = {
         task["employeeId"]: (task, phase["stage"], set(phase["dependsOnEmployees"]))
         for phase in plan["stages"]
@@ -231,12 +232,13 @@ def normalize_record(company, packet, *, plan=None):
     require(isinstance(runtime, dict) and runtime.get("provider") == "Codex", "Case requires its Codex runtime provenance")
     return {
         "schemaVersion": 1, "caseId": case_id, "title": packet["title"], "kind": packet["kind"],
-        "caseType": case_type, "focus": focus, "owner": packet["owner"], "source": packet["source"],
+        "caseType": case_type, "focus": plan["focus"], "owner": packet["owner"], "source": packet["source"],
         "informationCutoff": iso(cutoff), "status": status,
         "updatedAt": iso(max(timestamp(run["observedAt"]) for run in runs)),
         "orderPlaced": False, "runtime": runtime, "plan": plan, "decision": proposal,
         "outcome": packet.get("outcome"), "runs": runs,
         **({"candidateCodes": packet["candidateCodes"]} if "candidateCodes" in packet else {}),
+        **({"requiredWork": required_work} if required_work is not None else {}),
     }
 
 
@@ -304,16 +306,21 @@ def normalize_review(company, case, packet):
         require(employee_id != 31 or evaluator_id in {1, 2}, "Only No.1 and No.2 may review No.31")
         require(not any(key in row for key in ("grade", "score", "formalGrade")), "Case evidence cannot award an HR grade")
         require_text(row["findings"], "Evaluation findings")
+        effect = row.get("decisionEffect")
+        require(effect is None or effect in ("changed", "confirmed", "blocked", "no_additional_value"), "Invalid documented decision effect")
         if row.get("improvementAction") is not None:
             require_text(row["improvementAction"], "Evaluation improvementAction")
         key = (run_id, evaluator_id)
         require(key not in keys, "Duplicate evaluation evidence")
         keys.add(key)
-        evidence.append({
+        entry = {
             "employeeId": employee_id, "runId": run_id, "evaluatorId": evaluator_id,
             "findings": row["findings"], "improvementAction": row.get("improvementAction"),
             "sources": source_refs(company, row.get("sources", sources)),
-        })
+        }
+        if effect is not None:
+            entry["decisionEffect"] = effect
+        evidence.append(entry)
     for run_id in {row["runId"] for row in evidence if row["employeeId"] == 31}:
         require({(run_id, 1), (run_id, 2)} <= keys, "No.31 needs evidence from both No.1 and No.2")
     return {

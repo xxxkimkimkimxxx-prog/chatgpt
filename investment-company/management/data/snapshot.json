@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "scope": "repository",
-  "updatedAt": "2026-11-30T14:08:28Z",
+  "updatedAt": "2026-12-01T13:59:25Z",
   "organization": {
     "headcount": 37,
     "departments": [
@@ -107,6 +107,65 @@
           "リスク検証とレッドチームの反証",
           "基準時点の投資ルール",
           "人事レビュー時のNo.31の評価証跡とNo.2の統制監査票"
+        ],
+        "codexRole": "investment_01",
+        "assignmentOptions": [
+          {
+            "caseType": "daytrade",
+            "focus": "default"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "earnings"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "liquidity"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "bearCase"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "theme"
+          },
+          {
+            "caseType": "swing",
+            "focus": "default"
+          },
+          {
+            "caseType": "swing",
+            "focus": "flows"
+          },
+          {
+            "caseType": "swing",
+            "focus": "portfolio"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "default"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "financial"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "strategy"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "portfolio"
+          },
+          {
+            "caseType": "performanceReview",
+            "focus": "default"
+          },
+          {
+            "caseType": "investorModelBenchmark",
+            "focus": "default"
+          }
         ]
       },
       {
@@ -125,6 +184,13 @@
           "適用時点の投資ルールと権限定義",
           "案件の提出物と承認・引継ぎ証跡",
           "No.31の評価根拠となる人事監査記録"
+        ],
+        "codexRole": "investment_02",
+        "assignmentOptions": [
+          {
+            "caseType": "performanceReview",
+            "focus": "default"
+          }
         ]
       },
       {
@@ -143,6 +209,29 @@
           "基準時点以前の取引所・PTS・一次開示の観測資料",
           "取引日・権利日・経済指標の公表資料",
           "別工程の追跡時のみ保有・損益資料の更新時刻"
+        ],
+        "codexRole": "investment_03",
+        "assignmentOptions": [
+          {
+            "caseType": "marketIntelligence",
+            "focus": "default"
+          },
+          {
+            "caseType": "marketIntelligence",
+            "focus": "crossMarket"
+          },
+          {
+            "caseType": "marketIntelligence",
+            "focus": "flows"
+          },
+          {
+            "caseType": "marketIntelligence",
+            "focus": "theme"
+          },
+          {
+            "caseType": "performanceReview",
+            "focus": "default"
+          }
         ]
       },
       {
@@ -160,6 +249,17 @@
         "inputs": [
           "中央銀行・統計機関による基準時点以前の公表資料",
           "同時点の市場予想、経済指標、地政学の公表資料"
+        ],
+        "codexRole": "investment_04",
+        "assignmentOptions": [
+          {
+            "caseType": "marketIntelligence",
+            "focus": "default"
+          },
+          {
+            "caseType": "marketIntelligence",
+            "focus": "crossMarket"
+          }
         ]
       },
       {
@@ -177,6 +277,13 @@
         "inputs": [
           "基準時点の円相場・日米金利・商品価格",
           "業界と企業が開示した価格感応度・原材料費"
+        ],
+        "codexRole": "investment_05",
+        "assignmentOptions": [
+          {
+            "caseType": "marketIntelligence",
+            "focus": "crossMarket"
+          }
         ]
       },
       {
@@ -194,6 +301,13 @@
         "inputs": [
           "基準時点の米国株・NASDAQ・SOXと構成銘柄のデータ",
           "米国・国内企業の決算、設備投資、関連事業の開示"
+        ],
+        "codexRole": "investment_06",
+        "assignmentOptions": [
+          {
+            "caseType": "marketIntelligence",
+            "focus": "crossMarket"
+          }
         ]
       },
       {
@@ -211,6 +325,17 @@
         "inputs": [
           "同時点の日経・TOPIX・東証33業種の市況",
           "東証上場ユニバースの個別銘柄と指数寄与資料"
+        ],
+        "codexRole": "investment_07",
+        "assignmentOptions": [
+          {
+            "caseType": "marketIntelligence",
+            "focus": "default"
+          },
+          {
+            "caseType": "swing",
+            "focus": "portfolio"
+          }
         ]
       },
       {
@@ -228,6 +353,25 @@
         "inputs": [
           "TDnet・企業IRの開示原文と訂正履歴",
           "基準時点までの関連報道、イベント日程と公表時刻"
+        ],
+        "codexRole": "investment_08",
+        "assignmentOptions": [
+          {
+            "caseType": "marketIntelligence",
+            "focus": "default"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "default"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "earnings"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "bearCase"
+          }
         ]
       },
       {
@@ -245,6 +389,21 @@
         "inputs": [
           "日本上場ユニバースとスクリーニングの基準",
           "基準時点以前の公開材料・PTS・売買代金・業種比較資料"
+        ],
+        "codexRole": "investment_09",
+        "assignmentOptions": [
+          {
+            "caseType": "marketIntelligence",
+            "focus": "flows"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "liquidity"
+          },
+          {
+            "caseType": "swing",
+            "focus": "flows"
+          }
         ]
       },
       {
@@ -262,6 +421,21 @@
         "inputs": [
           "決算短信・決算説明資料と原文の公表時刻",
           "前期・当期のセグメント実績、会社計画と進捗"
+        ],
+        "codexRole": "investment_10",
+        "assignmentOptions": [
+          {
+            "caseType": "longterm",
+            "focus": "default"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "financial"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "portfolio"
+          }
         ]
       },
       {
@@ -279,6 +453,13 @@
         "inputs": [
           "企業のBS・CF・損益計算書と注記",
           "資本効率・設備投資・負債に関する開示"
+        ],
+        "codexRole": "investment_11",
+        "assignmentOptions": [
+          {
+            "caseType": "longterm",
+            "focus": "financial"
+          }
         ]
       },
       {
@@ -296,6 +477,21 @@
         "inputs": [
           "官公庁・業界団体の市場統計",
           "競合企業の開示、製品・代替技術・顧客構成の資料"
+        ],
+        "codexRole": "investment_12",
+        "assignmentOptions": [
+          {
+            "caseType": "swing",
+            "focus": "default"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "default"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "strategy"
+          }
         ]
       },
       {
@@ -313,6 +509,17 @@
         "inputs": [
           "現行・過去の中期計画、進捗と決算資料",
           "投資・M&A・株主還元・負債の実績開示"
+        ],
+        "codexRole": "investment_13",
+        "assignmentOptions": [
+          {
+            "caseType": "longterm",
+            "focus": "strategy"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "portfolio"
+          }
         ]
       },
       {
@@ -330,6 +537,21 @@
         "inputs": [
           "基準時点の株価と財務・株式数",
           "同業比較資料と配当・自社株買い・希薄化の開示"
+        ],
+        "codexRole": "investment_14",
+        "assignmentOptions": [
+          {
+            "caseType": "longterm",
+            "focus": "default"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "financial"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "portfolio"
+          }
         ]
       },
       {
@@ -347,6 +569,21 @@
         "inputs": [
           "寄り前に利用可能な前日値・気配と初動条件",
           "寄り後の判定と事後検証に限り、当該時点の分足・VWAP・値動き"
+        ],
+        "codexRole": "investment_15",
+        "assignmentOptions": [
+          {
+            "caseType": "daytrade",
+            "focus": "default"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "earnings"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "bearCase"
+          }
         ]
       },
       {
@@ -364,6 +601,21 @@
         "inputs": [
           "判断時点以前の出来高・売買代金・板とスプレッド",
           "寄り後の執行確認時のみ当該時点の板と売買データ"
+        ],
+        "codexRole": "investment_16",
+        "assignmentOptions": [
+          {
+            "caseType": "daytrade",
+            "focus": "default"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "liquidity"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "bearCase"
+          }
         ]
       },
       {
@@ -381,6 +633,21 @@
         "inputs": [
           "基準時点の調整済み日足・週足",
           "同期間の同業・ベンチマークとイベント日程"
+        ],
+        "codexRole": "investment_17",
+        "assignmentOptions": [
+          {
+            "caseType": "swing",
+            "focus": "default"
+          },
+          {
+            "caseType": "swing",
+            "focus": "flows"
+          },
+          {
+            "caseType": "swing",
+            "focus": "portfolio"
+          }
         ]
       },
       {
@@ -399,6 +666,17 @@
           "候補の仮説と無効化条件",
           "基準時点以前の板・スプレッド・売買単位とイベント日程",
           "仮想執行で使用する条件と根拠"
+        ],
+        "codexRole": "investment_18",
+        "assignmentOptions": [
+          {
+            "caseType": "daytrade",
+            "focus": "liquidity"
+          },
+          {
+            "caseType": "swing",
+            "focus": "default"
+          }
         ]
       },
       {
@@ -416,6 +694,17 @@
         "inputs": [
           "保有レビュー工程のみ、時点付きの保有と損益",
           "同工程で使う配分・集中・相関・下振れの評価資料"
+        ],
+        "codexRole": "investment_19",
+        "assignmentOptions": [
+          {
+            "caseType": "swing",
+            "focus": "portfolio"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "portfolio"
+          }
         ]
       },
       {
@@ -434,6 +723,25 @@
           "確定した一次分析と候補別の無効化条件",
           "候補の時点付き価格・滑り・ギャップ・流動性と案件リスク条件",
           "保有レビュー工程のみ基準時点の集中リスク資料"
+        ],
+        "codexRole": "investment_20",
+        "assignmentOptions": [
+          {
+            "caseType": "daytrade",
+            "focus": "default"
+          },
+          {
+            "caseType": "swing",
+            "focus": "default"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "financial"
+          },
+          {
+            "caseType": "investorModelBenchmark",
+            "focus": "default"
+          }
         ]
       },
       {
@@ -451,6 +759,29 @@
         "inputs": [
           "決算・FOMC・日銀・地政学の公表時点と日程",
           "基準時点以前の金利・為替・商品指標と影響経路の資料"
+        ],
+        "codexRole": "investment_21",
+        "assignmentOptions": [
+          {
+            "caseType": "daytrade",
+            "focus": "earnings"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "bearCase"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "theme"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "default"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "strategy"
+          }
         ]
       },
       {
@@ -468,6 +799,17 @@
         "inputs": [
           "基準時点以前の現物・PTSの板、売買代金、スプレッド",
           "気配・値幅制限と売買単位の資料"
+        ],
+        "codexRole": "investment_22",
+        "assignmentOptions": [
+          {
+            "caseType": "daytrade",
+            "focus": "liquidity"
+          },
+          {
+            "caseType": "swing",
+            "focus": "flows"
+          }
         ]
       },
       {
@@ -485,6 +827,13 @@
         "inputs": [
           "基準時点までの弱気材料に関する企業開示と価格・需給",
           "空売り公表データと反証に必要な事業情報"
+        ],
+        "codexRole": "investment_23",
+        "assignmentOptions": [
+          {
+            "caseType": "daytrade",
+            "focus": "bearCase"
+          }
         ]
       },
       {
@@ -502,6 +851,49 @@
         "inputs": [
           "固定された一次分析と資料",
           "一次分析で参照できた出典・反例候補・執行条件"
+        ],
+        "codexRole": "investment_24",
+        "assignmentOptions": [
+          {
+            "caseType": "daytrade",
+            "focus": "default"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "earnings"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "theme"
+          },
+          {
+            "caseType": "swing",
+            "focus": "default"
+          },
+          {
+            "caseType": "swing",
+            "focus": "portfolio"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "default"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "financial"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "strategy"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "portfolio"
+          },
+          {
+            "caseType": "investorModelBenchmark",
+            "focus": "default"
+          }
         ]
       },
       {
@@ -519,6 +911,17 @@
         "inputs": [
           "判断時点の材料、価格構造と執行条件",
           "判断前に利用可能だった過去判断、失敗分類と改善履歴"
+        ],
+        "codexRole": "investment_25",
+        "assignmentOptions": [
+          {
+            "caseType": "daytrade",
+            "focus": "liquidity"
+          },
+          {
+            "caseType": "swing",
+            "focus": "flows"
+          }
         ]
       },
       {
@@ -537,6 +940,13 @@
           "レビュー対象の固定判断・仮想執行条件",
           "実績確認用の承認済み約定・損益証拠",
           "事後比較工程の時刻付き市場・板・約定可能性の資料"
+        ],
+        "codexRole": "investment_26",
+        "assignmentOptions": [
+          {
+            "caseType": "performanceReview",
+            "focus": "default"
+          }
         ]
       },
       {
@@ -554,6 +964,13 @@
         "inputs": [
           "固定した過去決裁書と判断時点の根拠",
           "四半期再審査用の新規IR・進捗データと過去の改善指示"
+        ],
+        "codexRole": "investment_27",
+        "assignmentOptions": [
+          {
+            "caseType": "performanceReview",
+            "focus": "default"
+          }
         ]
       },
       {
@@ -571,6 +988,21 @@
         "inputs": [
           "取引所等が公表した信用残・空売り・投資主体の売買",
           "ETF・指数リバランスの公表と実施日資料"
+        ],
+        "codexRole": "investment_28",
+        "assignmentOptions": [
+          {
+            "caseType": "marketIntelligence",
+            "focus": "flows"
+          },
+          {
+            "caseType": "swing",
+            "focus": "flows"
+          },
+          {
+            "caseType": "swing",
+            "focus": "portfolio"
+          }
         ]
       },
       {
@@ -588,6 +1020,13 @@
         "inputs": [
           "決算前に公表されたコンセンサス、会社計画、株価",
           "判断時点で利用可能な実績と一次開示"
+        ],
+        "codexRole": "investment_29",
+        "assignmentOptions": [
+          {
+            "caseType": "daytrade",
+            "focus": "earnings"
+          }
         ]
       },
       {
@@ -605,6 +1044,13 @@
         "inputs": [
           "基準時点前に取得可能な求人・価格・アプリ順位・Web需要",
           "比較対象の業界統計とデータ抽出・利用条件"
+        ],
+        "codexRole": "investment_30",
+        "assignmentOptions": [
+          {
+            "caseType": "marketIntelligence",
+            "focus": "flows"
+          }
         ]
       },
       {
@@ -623,6 +1069,13 @@
         "inputs": [
           "No.31自身の評価資料を除く活動証跡と担当機会の記録",
           "既存評価方針、他社員の週次履歴と全社の改善試行記録"
+        ],
+        "codexRole": "investment_31",
+        "assignmentOptions": [
+          {
+            "caseType": "performanceReview",
+            "focus": "default"
+          }
         ]
       },
       {
@@ -640,6 +1093,17 @@
         "inputs": [
           "基準時点以前の報道、規制資料、技術・実装に関する一次資料",
           "過去掲載と当該資料の公表時刻"
+        ],
+        "codexRole": "investment_32",
+        "assignmentOptions": [
+          {
+            "caseType": "marketIntelligence",
+            "focus": "theme"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "theme"
+          }
         ]
       },
       {
@@ -657,6 +1121,17 @@
         "inputs": [
           "発掘済みニュース・構造変化と業界資料",
           "基準時点の日本上場企業一覧・事業構成"
+        ],
+        "codexRole": "investment_33",
+        "assignmentOptions": [
+          {
+            "caseType": "marketIntelligence",
+            "focus": "theme"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "theme"
+          }
         ]
       },
       {
@@ -674,6 +1149,21 @@
         "inputs": [
           "候補の受益条件と価値連鎖",
           "基準時点までの決算、受注・顧客・技術の一次開示と価格資料"
+        ],
+        "codexRole": "investment_34",
+        "assignmentOptions": [
+          {
+            "caseType": "marketIntelligence",
+            "focus": "theme"
+          },
+          {
+            "caseType": "daytrade",
+            "focus": "theme"
+          },
+          {
+            "caseType": "longterm",
+            "focus": "strategy"
+          }
         ]
       },
       {
@@ -691,6 +1181,13 @@
         "inputs": [
           "全モデル共通の8:00時点の固定候補・資料",
           "固定資料内の目立つニュース、直近価格とモメンタム"
+        ],
+        "codexRole": "investment_35",
+        "assignmentOptions": [
+          {
+            "caseType": "investorModelBenchmark",
+            "focus": "default"
+          }
         ]
       },
       {
@@ -708,6 +1205,13 @@
         "inputs": [
           "全モデル共通の8:00時点の固定候補・資料",
           "固定資料内の材料鮮度、時点付き需給・価格行動、執行条件"
+        ],
+        "codexRole": "investment_36",
+        "assignmentOptions": [
+          {
+            "caseType": "investorModelBenchmark",
+            "focus": "default"
+          }
         ]
       },
       {
@@ -725,11 +1229,86 @@
         "inputs": [
           "全モデル共通の8:00時点の固定候補・資料",
           "固定資料内のコンセンサス・業績修正・指数・流動性・執行容量"
+        ],
+        "codexRole": "investment_37",
+        "assignmentOptions": [
+          {
+            "caseType": "investorModelBenchmark",
+            "focus": "default"
+          }
         ]
       }
     ]
   },
   "cases": [
+    {
+      "caseId": "lean-flow-evidence-2026-12-01",
+      "title": "機関投資家フローの証拠確認・2名編成試験",
+      "kind": "historical_rehearsal",
+      "status": "completed",
+      "owner": "case_owner",
+      "updatedAt": "2026-12-01T13:59:25Z",
+      "source": "investment-company/pilot/runs/lean-flow-evidence-2026-12-01.json",
+      "decision": null,
+      "outcome": {
+        "stage": "research",
+        "status": "evidence_required",
+        "topic": "機関投資家フローの証拠確認・2名編成試験",
+        "reason": "機関フローの根拠が不足しているため採用保留。一次分析No.28とデータ確認No.3の2名で確認が完了した。"
+      },
+      "review": null,
+      "runs": [
+        {
+          "caseId": "lean-flow-evidence-2026-12-01",
+          "employeeId": 28,
+          "runId": "lean-flow-evidence-2026-12-01-28",
+          "nativeTask": "/root/lean_flow_28",
+          "stage": "analysis",
+          "assignedTask": "機関投資家の売買を判断に使えるか確認",
+          "launchObservedFrom": "2026-12-01T13:57:06Z",
+          "completionObservedAt": "2026-12-01T13:58:06Z",
+          "status": "completed",
+          "error": null,
+          "reportsTo": "case_owner",
+          "upstreamRunIds": [],
+          "sources": [
+            "investment-company/hr/activity/2026-12-01/daytrade.json"
+          ],
+          "artifact": {
+            "summary": "資料のNo.28欄は機関フロー未取得。取引高と売買代金から機関投資家の売買方向や差引額は特定できない。銘柄、集計期間、投資主体区分、買越・売越額と出所、公表・取得時刻が確認できるまで機関フローを判断材料に採用しない。"
+          }
+        },
+        {
+          "caseId": "lean-flow-evidence-2026-12-01",
+          "employeeId": 3,
+          "runId": "lean-flow-evidence-2026-12-01-3",
+          "nativeTask": "/root/lean_flow_03",
+          "stage": "dataReview",
+          "assignedTask": "分析結果の証拠、判断への影響、追加担当の必要性を確認",
+          "launchObservedFrom": "2026-12-01T13:58:06Z",
+          "completionObservedAt": "2026-12-01T13:59:25Z",
+          "status": "completed",
+          "error": null,
+          "reportsTo": "case_owner",
+          "upstreamRunIds": [
+            "lean-flow-evidence-2026-12-01-28"
+          ],
+          "sources": [
+            "investment-company/hr/activity/2026-12-01/daytrade.json"
+          ],
+          "artifact": {
+            "summary": "取引高と売買代金は市場全体の活発さの指標。主体別の売買方向・差引額と寄り後実測がなく判断は保留。元の日次記録の独立実行は未検証。必要な原資料との照合はNo.3が担当でき、この案件に追加の役割は不要。"
+          }
+        }
+      ],
+      "staffing": {
+        "requiredWork": [
+          "investment_28"
+        ],
+        "employeeCount": 2,
+        "baselineEmployeeCount": 4
+      }
+    },
     {
       "caseId": "phase4-theme-2026-09-06",
       "title": "AIデータセンターの電力制約と価格変動",
@@ -1179,9 +1758,9 @@
     "agentStatus": {
       "running": 0,
       "waiting": 0,
-      "completed": 10,
+      "completed": 11,
       "error": 0,
-      "unobserved": 27
+      "unobserved": 26
     },
     "statuses": {
       "1": "completed",
@@ -1211,7 +1790,7 @@
       "25": "unobserved",
       "26": "unobserved",
       "27": "unobserved",
-      "28": "unobserved",
+      "28": "completed",
       "29": "unobserved",
       "30": "unobserved",
       "31": "unobserved",

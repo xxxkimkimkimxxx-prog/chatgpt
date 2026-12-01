@@ -8,6 +8,16 @@ const statuses = {
   unobserved: ["未観測", "neutral"],
 };
 
+const caseLabels = {
+  marketIntelligence: "市場情報", daytrade: "デイトレ", swing: "スイング", longterm: "中長期",
+  performanceReview: "成績レビュー", investorModelBenchmark: "モデル比較",
+};
+
+const focusLabels = {
+  default: "標準", crossMarket: "海外市場", flows: "需給", theme: "テーマ", earnings: "決算",
+  liquidity: "流動性", bearCase: "弱気ケース", portfolio: "ポートフォリオ", financial: "財務", strategy: "事業戦略",
+};
+
 function statusBadge(status) {
   const kind = Object.hasOwn(statuses, status) ? status : "unobserved";
   return badge(...statuses[kind]);
@@ -44,7 +54,8 @@ function observations(metrics) {
       ...list.map(({ status, count }) => el("div", { class: "status-count" },
         el("dt", {}, statusBadge(status)),
         el("dd", {}, number(count))))),
-    el("p", { class: "muted small" }, "社員ごとの最新記録。実行証跡のない社員は未観測と表示します。"));
+    el("p", { class: "muted small" }, "未観測は実行記録がない状態です。担当できる案件と成果物は組織図で確認できます。",
+      " ", link("組織図", "#organization")));
 }
 
 function caseRows(cases) {
@@ -143,6 +154,7 @@ function reportLabel(receiver, employees) {
 
 function member(employee, status, last, employees) {
   const receiver = last ? reportLabel(last.run.reportsTo, employees) : null;
+  const assignments = employee.assignmentOptions ?? [];
   const detail = el("div", { class: "org-member-body" },
     el("h3", {}, "職務と担当範囲"),
     el("p", {}, employee.mission),
@@ -157,6 +169,11 @@ function member(employee, status, last, employees) {
       employee.inputs?.length ? el("dd", {}, employee.inputs.join("、")) : null,
       employee.kpis?.length ? el("dt", {}, "評価指標") : null,
       employee.kpis?.length ? el("dd", {}, employee.kpis.join("、")) : null),
+    assignments.length ? el("details", { class: "item" },
+      el("summary", {}, "担当できる案件"),
+      el("p", { class: "muted small" }, `配置指定 ${employee.codexRole}`),
+      el("ul", { class: "list" }, ...assignments.map(({ caseType, focus }) =>
+        el("li", {}, `${caseLabels[caseType] ?? caseType} · ${focusLabels[focus] ?? focus}`)))) : null,
     el("div", { class: "org-report" },
       el("h3", {}, "最新記録の報告先"),
       receiver ? el("p", {}, `No.${employee.id} → ${receiver}`) : el("p", {}, "報告経路の実行証跡はありません。"),

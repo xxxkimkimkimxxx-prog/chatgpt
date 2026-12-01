@@ -37,6 +37,8 @@ python3 -B investment-company/operations/export_dashboard.py --include-local
 
 自分のコンピューターで `/investment-company/management/?local=1` を開くと運用記録が表示される。このスナップショットを公開領域に置かない。現在のCloud環境ではCLIが初期化時に停止する。セッション内のネイティブサブエージェント経由でも、実際に観測したタスクID、時刻、参照資料、成果物、状態を記録して取り込める。起動に到達しなかった失敗には `launchFailure:true` とエラー・観測時刻を記録し、子IDや実開始時刻は補わない。
 
+必要な専門担当だけを呼ぶ場合は、案件JSONに `"requiredWork":["investment_28"]` のように指定する。 `--dry-run` で標準人数、選抜理由と資料の割当を確認できる。結果の記録を更新するときは元の `requiredWork` を保持する。独立レビューでは、所見・出典とともに任意の `decisionEffect` を記録できる。値は `changed`、`confirmed`、`blocked`、`no_additional_value`。ローカル人事画面で案件の成果物と照合する。
+
 ## 再実行・決裁・事後評価
 
 - 観測更新には `case_records.py update CASE_ID PACKET.json` を使う。案件全体のスナップショットを渡し、完了・失敗した行は原文のまま保持する。失敗の再試行は新しい実行IDを割り当て、`retryOf` で前回を参照する。原本と連番の更新履歴を別々に保管する。
