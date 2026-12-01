@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-01",
+  "runs": [
+    {
+      "time": "2026-12-01T10:57:37+09:00",
+      "holdingsAsOf": "2026-10-14",
+      "holdingsSha": "14d004cb383a6088813bed3fca7f396cc4dc8059",
+      "rows": [
+        {
+          "code": "2926",
+          "quantity": 1000,
+          "cost": 119,
+          "price": 102,
+          "time": "09:30",
+          "volume": 67800,
+          "turnover": 7000000,
+          "vwap": 102,
+          "support": "101/99–100",
+          "resistance": "102–104",
+          "decision": "見送り",
+          "pnl": -17000
+        },
+        {
+          "code": "4597",
+          "quantity": 3000,
+          "cost": 28.66,
+          "price": 27,
+          "time": "10:54",
+          "volume": 46436000,
+          "turnover": 1253796000,
+          "vwap": 27.000516840382463,
+          "support": "27",
+          "resistance": "28–30",
+          "decision": "見送り",
+          "pnl": -4980
+        },
+        {
+          "code": "5016",
+          "quantity": 200,
+          "cost": 3696,
+          "price": 2096,
+          "time": "10:55",
+          "volume": 9568500,
+          "turnover": 19774396000,
+          "vwap": 2066.6139938339343,
+          "support": "2008.5/2000",
+          "resistance": "2100/2121.5",
+          "decision": "候補",
+          "pnl": -320000
+        },
+        {
+          "code": "5027",
+          "quantity": 600,
+          "cost": 811.66,
+          "price": 600,
+          "time": "10:17",
+          "volume": 81500,
+          "turnover": 48594000,
+          "vwap": 596.2453987730062,
+          "support": "583",
+          "resistance": "604/613",
+          "decision": "見送り",
+          "pnl": -126996
+        },
+        {
+          "code": "8518",
+          "quantity": 200,
+          "cost": 162,
+          "price": 112,
+          "time": "09:32",
+          "volume": 7100,
+          "turnover": 1000000,
+          "vwap": 113.76,
+          "support": "112/108",
+          "resistance": "115–117",
+          "decision": "見送り",
+          "pnl": -10000
+        },
+        {
+          "code": "9432",
+          "quantity": 200,
+          "cost": 176.8,
+          "price": 167.9,
+          "time": "10:56",
+          "volume": 54725900,
+          "turnover": 9190049000,
+          "vwap": 167.92869555365922,
+          "support": "167",
+          "resistance": "169.3",
+          "decision": "見送り",
+          "pnl": -1780
+        }
+      ],
+      "total": -480756,
+      "delta": 10140,
+      "previousAuditMissing": true,
+      "jx": {
+        "state": "一巡兆候",
+        "creditDate": "2026-11-27",
+        "publicationDate": null,
+        "buy": 13822000,
+        "sell": 859600,
+        "ratio": 16.08,
+        "buyChange": 55100,
+        "sellChange": -61200,
+        "high": 2121.5,
+        "low": 2008.5,
+        "reason": "VWAP回復、前日安値割れから反発、信用買残微増と関連株劣後で昇格なし"
+      },
+      "limitations": [
+        "価格と出来高の時刻差あり",
+        "他銘柄最新信用残・機関空売り未確認",
+        "売買代金の一部丸め"
+      ],
+      "sources": [
+        "https://finance.yahoo.co.jp/quote/5016.T",
+        "https://jpxshort.net/stockdetail/5016",
+        "https://s.kabutan.jp/stocks/8518/",
+        "https://s.kabutan.jp/stocks/2926/"
+      ]
+    }
+  ]
+}
