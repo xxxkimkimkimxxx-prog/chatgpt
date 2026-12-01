@@ -1,240 +1,131 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "candidates": [
     {
-      "code": "146A",
-      "name": "コロンビア・ワークス",
-      "category": "Fresh Catalyst",
-      "thesis": "経常66.7→75.2億円、販売価格上振れ",
-      "risk": "不動産売却の時期偏重・金利・板薄",
-      "condition": "初動高値突破、VWAP維持、板厚と不動産同業確認",
       "rank": 1,
+      "code": "6857",
+      "name": "アドバンテスト",
+      "category": "Sector Alignment",
+      "previousClose": 28060,
+      "pts": 28834,
+      "thesis": "夜間PTS +2.76%、先物高",
+      "condition": "東エレク・ディスコ一致、初動高値突破、VWAP維持、出来高・売買代金増、指数先物一致、板厚・スプレッド確認",
+      "skip": "PTS先行の過大GU、半導体反落、初動安値割れ・VWAP回復不能",
       "confidence": "low",
       "upProbability": null,
-      "pts": null,
-      "institutionalFlow": null,
       "expectationGap": null,
+      "institutionalFlow": null,
       "rr": null,
       "expectedProfit": null,
-      "maximumLoss": null,
-      "skip": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+      "maximumLoss": null
     },
     {
-      "code": "2432",
-      "name": "DeNA",
-      "category": "Fresh Catalyst",
-      "thesis": "データホライゾン株売却益約75億円を28年3月期見込み",
-      "risk": "一過性・計上時期遠い・既存事業への寄与不明",
-      "condition": "TOPIX比強さ、VWAP維持、初動高値突破",
       "rank": 2,
-      "confidence": "low",
-      "upProbability": null,
-      "pts": null,
-      "institutionalFlow": null,
-      "expectationGap": null,
-      "rr": null,
-      "expectedProfit": null,
-      "maximumLoss": null,
-      "skip": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
-    },
-    {
-      "code": "285A",
-      "name": "キオクシア",
-      "category": "Continuation Momentum",
-      "thesis": "前日終値9496、始値8900、米ハイテク高",
-      "risk": "前日12.38%上昇、利益確定・過大GU",
-      "condition": "9520前日高値付近の売り吸収、メモリ同業一致、VWAP維持",
-      "rank": 3,
-      "confidence": "low",
-      "upProbability": null,
-      "pts": null,
-      "institutionalFlow": null,
-      "expectationGap": null,
-      "rr": null,
-      "expectedProfit": null,
-      "maximumLoss": null,
-      "skip": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
-    },
-    {
       "code": "5801",
       "name": "古河電工",
-      "category": "Sector Alignment",
-      "thesis": "前日終値2033、始値1862、光通信関連の資金流入",
-      "risk": "前日11.58%高、テーマ織込み・受注寄与未確認",
-      "condition": "2059前日高値付近の売り吸収、フジクラ等同業一致、VWAP維持",
-      "rank": 4,
+      "category": "Continuation Momentum",
+      "previousClose": 2120,
+      "pts": null,
+      "thesis": "前日+4.28%、高値2172、出来高5974万株（二次情報）",
+      "condition": "フジクラ一致、2172の売り吸収、VWAP維持、出来高・売買代金増、指数先物一致、板厚・スプレッド確認",
+      "skip": "連騰・受注寄与未確認、初動安値割れ・VWAP回復不能",
       "confidence": "low",
       "upProbability": null,
-      "pts": null,
-      "institutionalFlow": null,
       "expectationGap": null,
+      "institutionalFlow": null,
       "rr": null,
       "expectedProfit": null,
-      "maximumLoss": null,
-      "skip": "初動安値割れ、VWAP回復不能、板薄・スプレッド拡大、同業不一致"
+      "maximumLoss": null
+    },
+    {
+      "rank": 3,
+      "code": "4062",
+      "name": "イビデン",
+      "category": "Sector Alignment",
+      "previousClose": null,
+      "pts": null,
+      "thesis": "前日+5.50%（二次情報）",
+      "condition": "半導体基板同業一致、初動高値突破、VWAP維持、出来高・売買代金増、指数先物一致、板厚・スプレッド確認",
+      "skip": "テーマ織込み・指数反落、初動安値割れ・VWAP回復不能",
+      "confidence": "low",
+      "upProbability": null,
+      "expectationGap": null,
+      "institutionalFlow": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null
+    },
+    {
+      "rank": 4,
+      "code": "146A",
+      "name": "コロンビア・ワークス",
+      "category": "Continuation Momentum",
+      "previousClose": 2975,
+      "pts": null,
+      "thesis": "前日始値3100→終値2975、上方修正後の反落",
+      "condition": "3105回復、同業一致、板厚確認、VWAP維持、出来高・売買代金増、指数先物一致、板厚・スプレッド確認",
+      "skip": "寄り天再発・金利・売却時期依存、初動安値割れ・VWAP回復不能",
+      "confidence": "low",
+      "upProbability": null,
+      "expectationGap": null,
+      "institutionalFlow": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null
     }
   ],
+  "evidenceGap": [
+    "当日市場情報原本・テーマsummary・前日close-review 404",
+    "米国12/1確定値、機関需給、コンセンサス、寄り後板・VWAP未取得",
+    "保有10/14、実績10/5、監視10/2でblocked",
+    "独立モデル実行証明なし、厳密8時固定証明なし",
+    "新規IR一次情報未確認"
+  ],
+  "sources": [
+    "https://s.kabutan.jp/news/n202612020132/",
+    "https://finance.yahoo.co.jp/quote/6857.T/forum",
+    "https://shisan-note.org/rising-stocks-20261202/",
+    "https://nikkeiyosoku.com/stock/chart/146A/",
+    "https://finance.matsui.co.jp/stock/146A/chart/index",
+    "https://s.kabutan.jp/news/n202612011071/"
+  ],
+  "holdingsAsOf": "2026-10-14 21:47 JST",
+  "performanceAsOf": "2026-10-05 19:32 JST",
+  "watchlistAsOf": "2026-10-02 07:32 JST",
+  "previousReview": {
+    "backfilled": true,
+    "code": "146A",
+    "open": 3100,
+    "close": 2975,
+    "openToClose": -4.032258,
+    "firstTrade": "09:12",
+    "executionVerified": false
+  },
   "rankDelta": [
     {
-      "code": "146A",
-      "preWarningRank": 3,
-      "postWarningRank": 1,
-      "rankDelta": 2
-    },
-    {
-      "code": "2432",
-      "preWarningRank": 4,
-      "postWarningRank": 2,
-      "rankDelta": 2
-    },
-    {
-      "code": "285A",
+      "code": "6857",
       "preWarningRank": 1,
-      "postWarningRank": 3,
-      "rankDelta": -2
+      "postWarningRank": 1,
+      "rankDelta": 0
     },
     {
       "code": "5801",
       "preWarningRank": 2,
+      "postWarningRank": 2,
+      "rankDelta": 0
+    },
+    {
+      "code": "4062",
+      "preWarningRank": 4,
+      "postWarningRank": 3,
+      "rankDelta": 1
+    },
+    {
+      "code": "146A",
+      "preWarningRank": 3,
       "postWarningRank": 4,
-      "rankDelta": -2
+      "rankDelta": -1
     }
   ],
-  "warningDecisions": [
-    {
-      "agentId": 23,
-      "status": "accepted",
-      "reason": "急騰後利益確定",
-      "rankDelta": [
-        {
-          "code": "146A",
-          "preWarningRank": 3,
-          "postWarningRank": 1,
-          "rankDelta": 2
-        },
-        {
-          "code": "2432",
-          "preWarningRank": 4,
-          "postWarningRank": 2,
-          "rankDelta": 2
-        },
-        {
-          "code": "285A",
-          "preWarningRank": 1,
-          "postWarningRank": 3,
-          "rankDelta": -2
-        },
-        {
-          "code": "5801",
-          "preWarningRank": 2,
-          "postWarningRank": 4,
-          "rankDelta": -2
-        }
-      ]
-    },
-    {
-      "agentId": 24,
-      "status": "conditional",
-      "reason": "一過性利益",
-      "conditionChanges": "VWAP・相対強度必須"
-    },
-    {
-      "agentId": 29,
-      "status": "conditional",
-      "reason": "期待差未確認",
-      "conditionChanges": "確率保留"
-    }
-  ],
-  "improvements": [
-    {
-      "improvementId": "EXP-20261102-01",
-      "applied": true,
-      "affectedCandidates": [
-        "146A",
-        "2432",
-        "285A",
-        "5801"
-      ],
-      "rankDelta": [
-        {
-          "code": "146A",
-          "preWarningRank": 3,
-          "postWarningRank": 1,
-          "rankDelta": 2
-        },
-        {
-          "code": "2432",
-          "preWarningRank": 4,
-          "postWarningRank": 2,
-          "rankDelta": 2
-        },
-        {
-          "code": "285A",
-          "preWarningRank": 1,
-          "postWarningRank": 3,
-          "rankDelta": -2
-        },
-        {
-          "code": "5801",
-          "preWarningRank": 2,
-          "postWarningRank": 4,
-          "rankDelta": -2
-        }
-      ],
-      "conditionChanges": "急騰銘柄降格",
-      "reason": "反対意見→順位変更の帰属記録"
-    },
-    {
-      "improvementId": "EXP-20261102-02",
-      "applied": true,
-      "affectedCandidates": [
-        "146A",
-        "2432",
-        "285A",
-        "5801"
-      ],
-      "rankDelta": null,
-      "conditionChanges": "方向と執行分離",
-      "reason": "売買可能性と方向予測の分離"
-    },
-    {
-      "improvementId": "EXP-20261102-03",
-      "applied": true,
-      "affectedCandidates": [
-        "146A",
-        "2432",
-        "285A",
-        "5801"
-      ],
-      "rankDelta": null,
-      "conditionChanges": "古い入力blocked",
-      "reason": "入力データ鮮度ゲート"
-    }
-  ],
-  "evidenceGap": [
-    "当日7:30原本・テーマsummary・前日close-review・前日HR日次404",
-    "一次IR全文・PTS・機関フロー・コンセンサス未確認",
-    "寄り後実測なし、全市場網羅未確認",
-    "holdings 10/14、performance 10/5、watchlist 10/2 blocked",
-    "モデル独立実行・厳密8時固定未証明"
-  ],
-  "sources": [
-    "https://s.kabutan.jp/news/k202611300011/",
-    "https://finance.yahoo.co.jp/news/detail/d255c3f2a95707fc5f4c3811966a5c497529b10d",
-    "https://s.kabutan.jp/news/n202612010050/",
-    "https://fx.minkabu.jp/news/385800",
-    "https://shisan-note.org/rising-stocks-20261201/"
-  ],
-  "priorReview": {
-    "backfilled": true,
-    "code": "285A",
-    "previousClose": 8450,
-    "open": 8900,
-    "close": 9496,
-    "previousCloseToClose": 0.1237869822485207,
-    "openToClose": 0.06696629213483152,
-    "executionVerdict": "unverified"
-  },
-  "independentExecutionVerified": false,
-  "activitySaveFailure": false
+  "finalDecisionMaker": "user"
 }
