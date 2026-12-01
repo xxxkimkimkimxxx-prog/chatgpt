@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "caseId": "phase4-theme-2026-09-06",
+  "caseType": "historical_rehearsal",
+  "assignment": {
+    "caseType": "marketIntelligence",
+    "focus": "theme"
+  },
+  "sourceRevision": "2b28f3ba55f2edabeecbd4cf0e65f802a75d75c6",
+  "input": {
+    "source": "investment-company/theme-research/2026-09-06/ai-datacenter-power-flexibility.json",
+    "section": "sourceEvents",
+    "archivedOn": "2026-09-06",
+    "scope": "4 archived event summaries and their source types",
+    "informationCutoff": null,
+    "originalDisclosuresVerified": false
+  },
+  "runtime": {
+    "provider": "Codex",
+    "activation": "native_subagents_with_explicit_role_instructions",
+    "customProfilesLoaded": false,
+    "nativeIdentifier": "task path",
+    "clock": "coordinator_observation_utc",
+    "platformStartEndAvailable": false
+  },
+  "benchmarkEligible": false,
+  "orderPlaced": false,
+  "outcome": {
+    "stage": "research",
+    "status": "evidence_required",
+    "topic": "AIデータセンターの電力制約と価格変動",
+    "reason": "価値連鎖の接点候補を整理。一次資料の原本と同時点の実績が不足し実需・収益寄与は保留。"
+  },
+  "runs": [
+    {
+      "caseId": "phase4-theme-2026-09-06",
+      "employeeId": 32,
+      "runId": "phase4-theme-2026-09-06-32",
+      "nativeTask": "/root/theme_32",
+      "stage": "analysis",
+      "assignedTask": "ニュース発掘とテーマ仮説",
+      "launchObservedFrom": "2026-11-30T14:05:50Z",
+      "completionObservedAt": "2026-11-30T14:06:22Z",
+      "status": "completed",
+      "error": null,
+      "reportsTo": "case_owner",
+      "upstreamRunIds": [],
+      "sources": [
+        "investment-company/theme-research/2026-09-06/ai-datacenter-power-flexibility.json"
+      ],
+      "artifact": {
+        "summary": "同じ週に発表された供給・運用・調達の動きを、AIデータセンターの電力制約と価格変動を和らげ得る仮説として整理。デジタルグリッドは企業トップページ参照のため個別発表の追跡性が低いと指摘。"
+      }
+    },
+    {
+      "caseId": "phase4-theme-2026-09-06",
+      "employeeId": 33,
+      "runId": "phase4-theme-2026-09-06-33",
+      "nativeTask": "/root/theme_33",
+      "stage": "mapping",
+      "assignedTask": "供給・運用・調達の価値連鎖",
+      "launchObservedFrom": "2026-11-30T14:06:22Z",
+      "completionObservedAt": "2026-11-30T14:06:54Z",
+      "status": "completed",
+      "error": null,
+      "reportsTo": "case_owner",
+      "upstreamRunIds": [
+        "phase4-theme-2026-09-06-32"
+      ],
+      "sources": [
+        "investment-company/theme-research/2026-09-06/ai-datacenter-power-flexibility.json"
+      ],
+      "artifact": {
+        "summary": "日立・Bloomの協業は供給、HMAX拡充は運用、1年再エネPPAは調達の直接接点候補。JJ-Linkの先物・現物連携は間接接点。燃料供給とPPA更新価格を逆風候補として実績確認へ引き継いだ。"
+      }
+    },
+    {
+      "caseId": "phase4-theme-2026-09-06",
+      "employeeId": 34,
+      "runId": "phase4-theme-2026-09-06-34",
+      "nativeTask": "/root/theme_34",
+      "stage": "verification",
+      "assignedTask": "実需・収益寄与の裏付け",
+      "launchObservedFrom": "2026-11-30T14:06:54Z",
+      "completionObservedAt": "2026-11-30T14:07:31Z",
+      "status": "completed",
+      "error": null,
+      "reportsTo": "case_owner",
+      "upstreamRunIds": [
+        "phase4-theme-2026-09-06-32",
+        "phase4-theme-2026-09-06-33"
+      ],
+      "sources": [
+        "investment-company/theme-research/2026-09-06/ai-datacenter-power-flexibility.json"
+      ],
+      "artifact": {
+        "summary": "実需と収益寄与を保留。有償導入、受注、稼働容量、契約電力量、単価、原価、粗利を確認条件とした。JJ-Linkはデータセンター関連のヘッジ利用の裏付けが必要。"
+      }
+    },
+    {
+      "caseId": "phase4-theme-2026-09-06",
+      "employeeId": 3,
+      "runId": "phase4-theme-2026-09-06-3",
+      "nativeTask": "/root/theme_03",
+      "stage": "dataReview",
+      "assignedTask": "出典と時点・利用可否の確認",
+      "launchObservedFrom": "2026-11-30T14:07:31Z",
+      "completionObservedAt": "2026-11-30T14:08:28Z",
+      "status": "completed",
+      "error": null,
+      "reportsTo": "case_owner",
+      "upstreamRunIds": [
+        "phase4-theme-2026-09-06-32",
+        "phase4-theme-2026-09-06-33",
+        "phase4-theme-2026-09-06-34"
+      ],
+      "sources": [
+        "investment-company/theme-research/2026-09-06/ai-datacenter-power-flexibility.json"
+      ],
+      "artifact": {
+        "summary": "一次開示原本と公表時刻を未確認と判定。接点はテーマ仮説に利用できる。実需・収益性の判断は保留し、原本と契約・稼働・決算資料を同じ案件と期間で照合するよう求めた。"
+      }
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "schemaVersion": 1,
+  "caseId": "pilot-2026-11-30",
+  "caseType": "historical_rehearsal",
+  "sourceRevision": "bd1737d1c90eb074fda478e393222730433d3cd8",
+  "input": "investment-company/pilot/case-2026-11-30.md",
+  "candidateCodes": ["9009", "285A", "6857", "3237"],
+  "runtime": {
+    "provider": "Codex",
+    "activation": "native_subagents_with_explicit_role_instructions",
+    "customProfilesLoaded": false,
+    "nativeIdentifier": "task path",
+    "clock": "coordinator_observation_utc",
+    "platformStartEndAvailable": false
+  },
+  "informationCutoff": null,
+  "benchmarkEligible": false,
+  "orderPlaced": false,
+  "decision": {
+    "runId": "pilot-2026-11-30-1",
+    "owner": "user",
+    "userApproval": "pending",
+    "recommendation": "watch_or_pass",
+    "postTradeReview": "not_applicable"
+  },
+  "runs": [
+    {
+      "caseId": "pilot-2026-11-30",
+      "employeeId": 35,
+      "runId": "pilot-2026-11-30-35",
+      "nativeTask": "/root/investment_35",
+      "stage": "analysis",
+      "assignedTask": "共通資料のみで4候補を独立分析",
+      "launchObservedFrom": "2026-11-30T13:49:44Z",
+      "completionObservedAt": "2026-11-30T13:50:35Z",
+      "status": "completed",
+      "error": null,
+      "reportsTo": 1,
+      "upstreamRunIds": [],
+      "sources": [
+        "investment-company/pilot/case-2026-11-30.md",
+        "investment-company/decision-memos/2026-11-30/daytrade.md"
+      ],
+      "artifact": {
+        "focus": "285A",
+        "avoid": "3237",
+        "assessments": [
+          {
+            "code": "9009",
+            "direction": "UP",
+            "relative": "OUTPERFORM",
+            "tradeability": "WATCH",
+            "confidence": "low",
+            "thesis": "増益・増配の二次情報。利益増の中心はOLC株売却益。",
+            "entryCondition": "一次IRで増配を確認し、寄り後の上昇と対TOPIXの優位が継続",
+            "takeProfitCondition": "上値更新の停止",
+            "stopCondition": "寄り後安値割れ、またはIRで材料を確認できない"
+          },
+          {
+            "code": "285A",
+            "direction": "UP",
+            "relative": "OUTPERFORM",
+            "tradeability": "WATCH",
+            "confidence": "medium",
+            "thesis": "11月27日の始値から終値への上昇と出来高。",
+            "entryCondition": "寄り後に前日終値を上回り対TOPIXでも強い",
+            "takeProfitCondition": "上値更新の停止",
+            "stopCondition": "前日終値割れ後に回復できない"
+          },
+          {
+            "code": "6857",
+            "direction": "UP",
+            "relative": "OUTPERFORM",
+            "tradeability": "WATCH",
+            "confidence": "low",
+            "thesis": "11月27日の前日比上昇。",
+            "entryCondition": "寄り直後の変動が落ち着いて前日終値と対TOPIXの優位を維持",
+            "takeProfitCondition": "上値更新の停止",
+            "stopCondition": "前日終値割れ後に回復できない"
+          },
+          {
+            "code": "3237",
+            "direction": "ABSTAIN",
+            "relative": "ABSTAIN",
+            "tradeability": "NO_TRADE",
+            "confidence": "low",
+            "thesis": "受注の二次情報。業績寄与不明。",
+            "entryCondition": null,
+            "takeProfitCondition": null,
+            "stopCondition": null
+          }
+        ],
+        "gaps": [
+          "一次IR未照合",
+          "寄り前気配・板・機関需給と当日の実測なし",
+          "厳密な情報締切未確認"
+        ]
+      }
+    },
+    {
+      "caseId": "pilot-2026-11-30",
+      "employeeId": 36,
+      "runId": "pilot-2026-11-30-36",
+      "nativeTask": "/root/investment_36",
+      "stage": "analysis",
+      "assignedTask": "共通資料のみで4候補を独立分析",
+      "launchObservedFrom": "2026-11-30T13:49:44Z",
+      "completionObservedAt": "2026-11-30T13:51:06Z",
+      "status": "completed",
+      "error": null,
+      "reportsTo": 1,
+      "upstreamRunIds": [],
+      "sources": [
+        "investment-company/pilot/case-2026-11-30.md",
+        "investment-company/decision-memos/2026-11-30/daytrade.md"
+      ],
+      "artifact": {
+        "focus": "285A",
+        "avoid": "3237",
+        "assessments": [
+          {
+            "code": "9009",
+            "direction": "ABSTAIN",
+            "relative": "ABSTAIN",
+            "tradeability": "WATCH",
+            "confidence": "low",
+            "thesis": "売却益中心で継続利益への寄与と織り込み度が不明。",
+            "entryCondition": "一次IR・公表時刻を照合し、押し目維持と対TOPIXの強さを確認",
+            "takeProfitCondition": "寄り後高値付近",
+            "stopCondition": "押し安値割れ。寄りの上昇を維持できなければ見送り"
+          },
+          {
+            "code": "285A",
+            "direction": "UP",
+            "relative": "ABSTAIN",
+            "tradeability": "WATCH",
+            "confidence": "low",
+            "thesis": "前日の上昇を追跡。平常時の出来高と買い主体が不明。",
+            "entryCondition": "8,450円維持か回復、押し安値切り上げ、寄り後高値までの利幅が損切り幅を上回る",
+            "takeProfitCondition": "寄り後高値付近",
+            "stopCondition": "押し安値割れ。大幅上放れで利幅が乏しければ見送り"
+          },
+          {
+            "code": "6857",
+            "direction": "ABSTAIN",
+            "relative": "ABSTAIN",
+            "tradeability": "WATCH",
+            "confidence": "low",
+            "thesis": "上昇材料と需給が不明。利益確定も想定。",
+            "entryCondition": "26,585円維持、初押し反発と対TOPIXの強さ",
+            "takeProfitCondition": "寄り後高値付近",
+            "stopCondition": "初押し安値割れ。寄り高値追いは見送り"
+          },
+          {
+            "code": "3237",
+            "direction": "ABSTAIN",
+            "relative": "ABSTAIN",
+            "tradeability": "NO_TRADE",
+            "confidence": "low",
+            "thesis": "発表後の価格反応、収益寄与と流動性は不明。",
+            "entryCondition": null,
+            "takeProfitCondition": null,
+            "stopCondition": null
+          }
+        ],
+        "gaps": [
+          "一次IR未照合",
+          "寄り前気配・板・機関需給と当日の実測なし",
+          "厳密な情報締切未確認"
+        ]
+      }
+    },
+    {
+      "caseId": "pilot-2026-11-30",
+      "employeeId": 37,
+      "runId": "pilot-2026-11-30-37",
+      "nativeTask": "/root/investment_37",
+      "stage": "analysis",
+      "assignedTask": "共通資料のみで4候補を独立分析",
+      "launchObservedFrom": "2026-11-30T13:49:44Z",
+      "completionObservedAt": "2026-11-30T13:51:06Z",
+      "status": "completed",
+      "error": null,
+      "reportsTo": 1,
+      "upstreamRunIds": [],
+      "sources": [
+        "investment-company/pilot/case-2026-11-30.md",
+        "investment-company/decision-memos/2026-11-30/daytrade.md"
+      ],
+      "artifact": {
+        "focus": "9009",
+        "avoid": "3237",
+        "assessments": [
+          {
+            "code": "9009",
+            "direction": "ABSTAIN",
+            "relative": "ABSTAIN",
+            "tradeability": "WATCH",
+            "confidence": "low",
+            "thesis": "本業寄与と市場予想との差が不明。",
+            "entryCondition": "一次IRで配当と修正内訳を照合。対TOPIXの優位と板の厚みを確認",
+            "takeProfitCondition": "含み益後の相対優位縮小",
+            "stopCondition": "寄り後押し安値割れ"
+          },
+          {
+            "code": "285A",
+            "direction": "ABSTAIN",
+            "relative": "ABSTAIN",
+            "tradeability": "WATCH",
+            "confidence": "low",
+            "thesis": "平常時比の出来高、機関需給が不明。",
+            "entryCondition": "板と売買代金、前日終値維持、対TOPIX・セクターの優位",
+            "takeProfitCondition": "含み益後に高値更新停止と相対優位縮小",
+            "stopCondition": "前日終値割れ"
+          },
+          {
+            "code": "6857",
+            "direction": "ABSTAIN",
+            "relative": "ABSTAIN",
+            "tradeability": "WATCH",
+            "confidence": "low",
+            "thesis": "業績修正とコンセンサス差を未確認。285Aとの集中懸念。",
+            "entryCondition": "板、対TOPIX・セクターの優位、合算エクスポージャーを確認",
+            "takeProfitCondition": "含み益後に対セクターの上昇が鈍化",
+            "stopCondition": "寄り後押し安値割れ"
+          },
+          {
+            "code": "3237",
+            "direction": "ABSTAIN",
+            "relative": "ABSTAIN",
+            "tradeability": "NO_TRADE",
+            "confidence": "low",
+            "thesis": "計上時期・利益寄与・必要な流動性が不明。",
+            "entryCondition": null,
+            "takeProfitCondition": null,
+            "stopCondition": null
+          }
+        ],
+        "gaps": [
+          "一次IR未照合",
+          "寄り前気配・板・機関需給と当日の実測なし",
+          "厳密な情報締切未確認"
+        ]
+      }
+    },
+    {
+      "caseId": "pilot-2026-11-30",
+      "employeeId": 20,
+      "runId": "pilot-2026-11-30-20",
+      "nativeTask": "/root/investment_20",
+      "stage": "risk",
+      "assignedTask": "3モデルの提出物を受けポジションとRRを評価",
+      "launchObservedFrom": "2026-11-30T13:51:06Z",
+      "completionObservedAt": "2026-11-30T13:52:44Z",
+      "status": "completed",
+      "error": null,
+      "reportsTo": 1,
+      "upstreamRunIds": [
+        "pilot-2026-11-30-35",
+        "pilot-2026-11-30-36",
+        "pilot-2026-11-30-37"
+      ],
+      "sources": [
+        "investment-company/pilot/case-2026-11-30.md",
+        "investment-company/decision-memos/2026-11-30/daytrade.md"
+      ],
+      "artifact": {
+        "summary": "全候補の最大損失、期待利益、RR、数量は未評価。仮説の方向を発注可能性や損益幅と同一視しない。",
+        "verification": {
+          "3237": "受注の一次IRと往復の執行可能性を確認。",
+          "6857": "当日のギャップと値持ち、285Aとの合算損失を確認。",
+          "9009": "一次IRで本業と売却益を区別し、寄り後の価格・出来高で利確と撤退の幅を見積もる。",
+          "285A": "8,450円の維持と押し安値、板と約定から手取り利幅・損失幅を見積もる。"
+        },
+        "shared": "手数料とスリッページ、ギャップ、承認済みの損失枠、板と売買単位、確率加重の期待利益に必要な結果分布を確認する。"
+      }
+    },
+    {
+      "caseId": "pilot-2026-11-30",
+      "employeeId": 24,
+      "runId": "pilot-2026-11-30-24",
+      "nativeTask": "/root/investment_24",
+      "stage": "risk",
+      "assignedTask": "3モデルの提出物を受け前提を反証",
+      "launchObservedFrom": "2026-11-30T13:51:06Z",
+      "completionObservedAt": "2026-11-30T13:52:44Z",
+      "status": "completed",
+      "error": null,
+      "reportsTo": 1,
+      "upstreamRunIds": [
+        "pilot-2026-11-30-35",
+        "pilot-2026-11-30-36",
+        "pilot-2026-11-30-37"
+      ],
+      "sources": [
+        "investment-company/pilot/case-2026-11-30.md",
+        "investment-company/decision-memos/2026-11-30/daytrade.md"
+      ],
+      "artifact": {
+        "summary": "方向と対TOPIXは全件保留を提案。共通出典への見解の一致を証拠の増加とみなさない。",
+        "counterarguments": {
+          "3237": "受注額から収益・計上時期は分からない。一次IRと流動性で見送り解除を判断。",
+          "6857": "前営業日の急騰は続伸と利益確定の両方に整合。TOPIXやセクターとの同時間帯比較が必要。",
+          "9009": "売却益が中心なら本業は改善しない可能性。公表時刻と資金使途、織り込みを検証。",
+          "285A": "前日終値を保っても当日始値を割って失速し得る。寄り前後の板と実測を確認。"
+        }
+      }
+    },
+    {
+      "caseId": "pilot-2026-11-30",
+      "employeeId": 1,
+      "runId": "pilot-2026-11-30-1",
+      "nativeTask": "/root/investment_01",
+      "stage": "committee",
+      "assignedTask": "一次分析と検証5件を比較し決裁者へ付議",
+      "launchObservedFrom": "2026-11-30T13:52:44Z",
+      "completionObservedAt": "2026-11-30T13:54:05Z",
+      "status": "completed",
+      "error": null,
+      "reportsTo": "user",
+      "upstreamRunIds": [
+        "pilot-2026-11-30-35",
+        "pilot-2026-11-30-36",
+        "pilot-2026-11-30-37",
+        "pilot-2026-11-30-20",
+        "pilot-2026-11-30-24"
+      ],
+      "sources": [
+        "investment-company/pilot/case-2026-11-30.md",
+        "investment-company/decision-memos/2026-11-30/daytrade.md"
+      ],
+      "artifact": {
+        "summary": "9009・285A・6857は監視、3237は見送り。方向・対TOPIXは証拠不足のため全件保留。",
+        "deliberation": {
+          "3237": "一次担当3名・No.20の見送りを採用。No.24の指摘に従い利益寄与、計上時期、板の確認で再審議。",
+          "6857": "No.35の強気・相対優位は少数意見。No.37・24の懸念を踏まえ、寄り後相対強度と285Aとの合算リスクを確認。",
+          "9009": "No.35の強気・相対優位は少数意見。No.37・24を踏まえ、本業と売却益を分離し、寄り後の相対強度を確認。",
+          "285A": "No.35・36の強気は2/3。相対優位はNo.35のみ。No.24の反例を踏まえ前日終値と当日始値の双方を基準にし、No.20のコスト込み損益を確認。"
+        },
+        "unresolved": "一次IR、寄り前気配・板、機関需給、当日実測、評価時点。最大損失・期待利益・RR・数量は未評価。"
+      }
+    }
+  ]
+}
