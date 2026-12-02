@@ -8,12 +8,17 @@
 
 ```sh
 python3 investment-company/organization/staff.py plan daytrade --focus liquidity
+python3 investment-company/organization/staff.py plan marketIntelligence --work investment_28
 python3 investment-company/organization/staff.py plan marketIntelligence --focus theme
 python3 investment-company/organization/staff.py catalog --employee 31
 python3 investment-company/organization/staff.py check
 ```
 
 [case-teams.json](case-teams.json) の6案件区分と重点から、案件責任者が配置を選ぶ。各計画は4〜6名を選び、Codex名、報告先、入力、成果物、前段依存を返す。区分だけを指定すると標準の編成を返す。未定義の区分や重点はエラーとして扱う。投資家モデル比較には、既存の比較委員会に加えデイトレ委員会のNo.20とNo.24を招集する。既存の比較試験の編成を踏襲した。
+
+`--work` に今回必要な専門担当のCodexロール名を指定すると、該当する編成の中から最少人数を選ぶ。複数の専門性が必要なら繰り返し指定する。機関投資家フローの確認では、標準4名の需給編成からNo.28とデータ検証のNo.3を選ぶ。発掘・価値連鎖・一次資料検証がつながるテーマ調査、独立した3モデル比較、投資案件のリスク・反証・議長、成績レビューの証拠検証と監督は必須工程として含める。組み合わせが既存の委員会権限で扱えない場合は、配置理由を再検討できるようエラーを返す。
+
+実行パケットでは `requiredWork` に同じロール名の配列を渡す。一次担当に資料が割り当てられていない場合は、起動前に止める。組織図で各担当が参加できる案件と成果物を確認できる。特定案件への割当・起動・評価は、それぞれの証跡が得られた時点で記録する。 [2名編成の実行記録](../pilot/runs/lean-flow-evidence-2026-12-01.json)
 
 ## 案件を進める手順
 

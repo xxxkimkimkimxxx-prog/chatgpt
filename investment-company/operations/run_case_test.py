@@ -111,6 +111,37 @@ class RunCaseTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "after the cutoff"):
             LAUNCHER["prepare_case"](packet)
 
+    def test_required_work_removes_unneeded_primary_roles_and_checks_evidence(self):
+        packet = {
+            "caseId": "test-flow", "title": "合成テスト", "caseType": "marketIntelligence",
+            "rehearsal": True, "informationCutoff": None, "requiredWork": ["investment_28"],
+            "evidence": [{"id": "flow", "type": "marketSnapshot", "source": "https://example.invalid/flows", "text": "合成資料"}],
+        }
+        plan = LAUNCHER["prepare_case"](packet)
+        self.assertEqual(plan["focus"], "flows")
+        self.assertEqual(plan["employeeCount"], 2)
+        self.assertEqual(plan["baselineEmployeeCount"], 4)
+        self.assertEqual([phase["tasks"][0]["employeeId"] for phase in plan["stages"]], [28, 3])
+        self.assertEqual(plan["stages"][1]["dependsOnEmployees"], [28])
+        packet["evidence"][0]["employeeIds"] = [3]
+        with self.assertRaisesRegex(ValueError, "No usable case evidence for investment_28"):
+            LAUNCHER["prepare_case"](packet)
+        packet["requiredWork"].append("investment_04")
+        with self.assertRaisesRegex(ValueError, "No team covers"):
+            LAUNCHER["prepare_case"](packet)
+
+    def test_required_work_preserves_investment_controls_and_benchmark(self):
+        packet = {
+            "caseId": "test-controls", "title": "合成テスト", "caseType": "daytrade",
+            "rehearsal": True, "informationCutoff": None, "requiredWork": ["investment_08"],
+            "evidence": [{"id": "ir", "type": "publicDisclosure", "source": "https://example.invalid/ir", "text": "合成資料"}],
+        }
+        plan = LAUNCHER["prepare_case"](packet)
+        self.assertEqual([[task["employeeId"] for task in phase["tasks"]] for phase in plan["stages"]], [[8], [20, 24], [1]])
+        packet.update(caseType="investorModelBenchmark", requiredWork=["investment_35"], candidateCodes=["0001", "0002", "0003"])
+        plan = LAUNCHER["prepare_case"](packet)
+        self.assertEqual([task["employeeId"] for task in plan["stages"][0]["tasks"]], [35, 36, 37])
+
 
 if __name__ == "__main__":
     unittest.main()

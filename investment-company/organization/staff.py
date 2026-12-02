@@ -135,12 +135,24 @@ def catalog(employees):
         }
 
 
-def make_plan(employees, committees, teams, case_type, focus):
-    stages = teams[case_type][focus]
+def make_plan(employees, committees, teams, case_type, focus, *, required_work=None):
+    baseline = teams[case_type][focus]
+    stages = baseline
+    if required_work is not None:
+        requested = set(required_work)
+        analysis = [employee_id for employee_id in baseline["analysis"] if role_name(employee_id) in requested]
+        if case_type == "performanceReview":
+            analysis = [employee_id for employee_id in baseline["analysis"] if employee_id in {3, 26} or employee_id in analysis]
+        if case_type == "investorModelBenchmark" or "mapping" in baseline:
+            analysis = baseline["analysis"]
+        if not analysis:
+            return None
+        stages = {**baseline, "analysis": analysis}
     require(tuple(stages) == tuple(stage for stage in STAGES if stage in stages), "Invalid stage order")
     require(stages.get("analysis") and all(stages.values()), "Missing initial analysis or empty stage")
     selected = [employee_id for ids in stages.values() for employee_id in ids]
-    require(4 <= len(selected) <= 6 and len(set(selected)) == len(selected), "Expected 4–6 distinct employees")
+    minimum = 2 if required_work is not None else 4
+    require(minimum <= len(selected) <= 6 and len(set(selected)) == len(selected), "Invalid staffing size or duplicate employee")
     eligible = set(committees[case_type])
     if case_type == "investorModelBenchmark":
         eligible |= {20, 24} & set(committees["daytrade"])
@@ -177,7 +189,48 @@ def make_plan(employees, committees, teams, case_type, focus):
             ],
         })
         upstream.extend(ids)
-    return {"caseType": case_type, "focus": focus, "employeeCount": len(selected), "finalDecisionMaker": "user", "stages": result}
+    plan = {"caseType": case_type, "focus": focus, "employeeCount": len(selected), "finalDecisionMaker": "user", "stages": result}
+    if required_work is not None:
+        plan["requiredWork"] = required_work
+        plan["baselineEmployeeCount"] = sum(map(len, baseline.values()))
+        for stage in result:
+            for task in stage["tasks"]:
+                task["assignmentReason"] = "requested_specialty" if task["codexRole"] in required_work else "workflow_requirement"
+    return plan
+
+
+def select_plan(employees, committees, teams, case_type, *, focus=None, required_work=None):
+    require(case_type in teams, f"Unknown case type; choose from {', '.join(teams)}")
+    options = teams[case_type]
+    require(focus is None or focus in options, f"Unknown focus; choose from {', '.join(options)}")
+    if required_work is None:
+        return make_plan(employees, committees, teams, case_type, focus or "default")
+    require(isinstance(required_work, list) and required_work
+            and all(isinstance(role, str) for role in required_work), "Specify at least one required specialist role")
+    requested = set(required_work)
+    require(len(requested) == len(required_work), "Required roles must be unique")
+    roles = {employee["codexRole"] for employee in employees.values()}
+    require(requested <= roles, f"Unknown required roles: {', '.join(sorted(requested - roles))}")
+
+    feasible = []
+    for option in (options if focus is None else (focus,)):
+        covered = {role_name(employee_id) for group in options[option].values() for employee_id in group}
+        if requested <= covered:
+            plan = make_plan(employees, committees, teams, case_type, option, required_work=required_work)
+            if plan:
+                feasible.append(plan)
+    require(feasible, "No team covers the requested specialties and required workflow; select compatible work with a primary task")
+    return min(feasible, key=lambda plan: plan["employeeCount"])
+
+
+def assignment_options(teams):
+    options = {}
+    for case_type, focuses in teams.items():
+        for focus, stages in focuses.items():
+            for employees in stages.values():
+                for employee_id in employees:
+                    options.setdefault(employee_id, []).append({"caseType": case_type, "focus": focus})
+    return options
 
 
 def check_teams(employees, committees, teams):
@@ -196,7 +249,8 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     plan = commands.add_parser("plan", help="Print a case team and handoff plan")
     plan.add_argument("case_type")
-    plan.add_argument("--focus", default="default")
+    plan.add_argument("--focus")
+    plan.add_argument("--work", action="append", help="Required specialty by Codex role name. Repeat for multiple roles.")
     people = commands.add_parser("catalog", help="Print employees and their existing evaluation history")
     people.add_argument("--employee", type=int)
     profiles = commands.add_parser("sync-profiles", help="Check reproducible TOML profiles")
@@ -215,9 +269,8 @@ def main():
         else:
             teams = read_json(ORGANIZATION / "case-teams.json")
             if args.command == "plan":
-                require(args.case_type in teams, f"Unknown case type; choose from {', '.join(teams)}")
-                require(args.focus in teams[args.case_type], f"Unknown focus; choose from {', '.join(teams[args.case_type])}")
-                print(json.dumps(make_plan(employees, committees, teams, args.case_type, args.focus), ensure_ascii=False, indent=2))
+                selected = select_plan(employees, committees, teams, args.case_type, focus=args.focus, required_work=args.work)
+                print(json.dumps(selected, ensure_ascii=False, indent=2))
             else:
                 check_teams(employees, committees, teams)
                 sync_profiles(employees)

@@ -33,8 +33,8 @@ class CaseRecordsTest(unittest.TestCase):
         self.company = Path(directory.name) / "investment-company"
         shutil.copytree(COMPANY / "organization", self.company / "organization")
 
-    def packet(self, case_type="daytrade", kind="operational"):
-        plan = case_plan(self.company, case_type, "default")
+    def packet(self, case_type="daytrade", kind="operational", *, required_work=None):
+        plan = case_plan(self.company, case_type, None, required_work)
         runs = []
         upstream = []
         for index, phase in enumerate(plan["stages"]):
@@ -58,6 +58,7 @@ class CaseRecordsTest(unittest.TestCase):
             "title": "Synthetic fixture", "caseType": case_type, "owner": "test-owner",
             "source": SOURCE, "orderPlaced": False, "runtime": {"provider": "Codex"},
             "informationCutoff": iso(START), "runs": runs,
+            **({"requiredWork": required_work} if required_work is not None else {}),
             "decision": ({
                 "runId": "attempt-1", "owner": "user", "recommendation": "hold",
                 "userApproval": "pending",
@@ -114,6 +115,25 @@ class CaseRecordsTest(unittest.TestCase):
             normalize_record(self.company, packet)
         row["observedAt"] = iso(START + timedelta(hours=1, minutes=1))
         self.assertEqual(normalize_record(self.company, packet)["status"], "running")
+
+    def test_required_work_and_documented_decision_effect_are_preserved(self):
+        packet = self.packet("marketIntelligence", required_work=["investment_28"])
+        record = normalize_record(self.company, packet)
+        self.assertEqual(record["status"], "completed")
+        self.assertEqual(record["focus"], "flows")
+        self.assertEqual(record["requiredWork"], ["investment_28"])
+        packet["requiredWork"] = ["investment_09"]
+        with self.assertRaisesRegex(ValueError, "assignment cannot change"):
+            normalize_update(self.company, record, packet)
+        review = {**self.review(), "evaluations": [{
+            "employeeId": 28, "runId": "attempt-28", "evaluatorId": 3,
+            "findings": "合成テストの所見", "decisionEffect": "blocked",
+        }]}
+        result = normalize_review(self.company, record, review)
+        self.assertEqual(result["evaluations"][0]["decisionEffect"], "blocked")
+        review["evaluations"][0]["decisionEffect"] = "unsupported"
+        with self.assertRaisesRegex(ValueError, "decision effect"):
+            normalize_review(self.company, record, review)
 
     def test_launch_failure_has_observation_without_native_worker_or_start(self):
         packet = self.packet()

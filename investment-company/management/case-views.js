@@ -164,6 +164,7 @@ function casePicker(records, selection, view) {
 }
 
 function selectedHeader(data, record) {
+  const staffing = record.staffing ?? record.plan;
   return el("div", { class: "stack" },
     el("div", { class: "item-header" },
       el("h3", {}, caseTitle(record)),
@@ -173,6 +174,9 @@ function selectedHeader(data, record) {
     fields([
       ["案件ID", record.caseId],
       ["案件責任者", employee(data, record.owner)],
+      ...(staffing?.baselineEmployeeCount != null ? [
+        ["案件編成", `${staffing.employeeCount}名（標準 ${staffing.baselineEmployeeCount}名）`],
+      ] : []),
       ["最終観測", shownDate(record.updatedAt)],
     ]),
     sourceList(record.source),

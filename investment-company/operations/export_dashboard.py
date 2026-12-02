@@ -58,6 +58,7 @@ def build_cases(include_local):
             "outcome": record.get("outcome"),
             "review": None,
             "runs": runs,
+            **({"staffing": record["staffing"]} if "staffing" in record else {}),
         })
     if include_local:
         cases.extend(load_operations(COMPANY))
@@ -80,11 +81,14 @@ def build_hr(staff, employees, cases):
             review = case.get("review") or {}
             for entry in review.get("evaluations", []):
                 if entry["employeeId"] == employee_id:
-                    observations.append({
+                    observation_entry = {
                         "caseId": case["caseId"], "asOf": review.get("asOf"),
                         "runId": entry["runId"], "findings": entry["findings"],
                         "improvementAction": entry.get("improvementAction"),
-                    })
+                    }
+                    if entry.get("decisionEffect") is not None:
+                        observation_entry["decisionEffect"] = entry["decisionEffect"]
+                    observations.append(observation_entry)
         rows.append({
             "id": employee_id,
             **{key: base.get(key) for key in (
@@ -187,6 +191,7 @@ def summarize(employees, cases, hr):
 def build_snapshot(include_local=False):
     staff = run_path(str(COMPANY / "organization" / "staff.py"))
     employees, _ = staff["load_organization"]()
+    assignments = staff["assignment_options"](read(COMPANY / "organization" / "case-teams.json"))
     roster = read(COMPANY / "organization" / "agents.json")
     cases = build_cases(include_local)
     hr = build_hr(staff, employees, cases)
@@ -214,7 +219,9 @@ def build_snapshot(include_local=False):
         "organization": {
             "headcount": roster["headcount"], "departments": roster["departments"],
             "agents": [{
-                key: employee[key] for key in ("id", "title", "department", "mission", "specialty", "artifact", "kpis", "inputs")
+                **{key: employee[key] for key in ("id", "title", "department", "mission", "specialty", "artifact", "kpis", "inputs")},
+                "codexRole": employee["codexRole"],
+                "assignmentOptions": assignments.get(employee["id"], []),
             } for employee in employees.values()],
         },
         "cases": cases,

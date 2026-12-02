@@ -42,6 +42,10 @@ function scoreLabel(row) {
 }
 
 function processObservations(observations) {
+  const effects = {
+    changed: '判断を変更', confirmed: '判断の根拠を確認', blocked: '根拠不足やリスクのため保留',
+    no_additional_value: '新たな寄与は確認できず',
+  };
   return el('section', { class: 'stack' },
     el('h3', {}, '案件でのプロセス検証'),
     ...observations.map(observation => el('details', { class: 'item' },
@@ -49,6 +53,7 @@ function processObservations(observations) {
       definitionRows([
         ['実行ID', observation.runId],
         ['所見', Array.isArray(observation.findings) ? observation.findings.join('。') : observation.findings],
+        ...(effects[observation.decisionEffect] ? [['判断への影響', effects[observation.decisionEffect]]] : []),
         ['改善指示', observation.improvementAction],
       ]),
       link('案件を確認', `#cases?case=${encodeURIComponent(observation.caseId)}`))));
