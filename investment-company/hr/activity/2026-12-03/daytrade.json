@@ -1,0 +1,1132 @@
+{
+  "date": "2026-12-03",
+  "candidates": [
+    {
+      "rank": 1,
+      "code": "4004",
+      "name": "レゾナック",
+      "previousClose": 14100,
+      "pts": 14500,
+      "ptsChangePct": 2.84,
+      "category": "Sector Alignment",
+      "thesis": "半導体材料関連、先物高とPTS反応（新規材料未確認）",
+      "condition": "半導体材料同業方向一致、初動高値突破、VWAP維持、出来高・売買代金増、板厚・スプレッド確認",
+      "skip": "9:10まで初値なし、過大GU、初動安値割れ、VWAP回復不能",
+      "redTeam": "材料収益寄与未確認、寄り天・材料出尽くしの可能性",
+      "confidence": "low",
+      "upProbability": null,
+      "expectationGap": null,
+      "institutionalFlow": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null,
+      "materialDirectness": "間接",
+      "revenueSensitivity": null,
+      "liquidity": null,
+      "source": "https://finance.yahoo.co.jp/quote/4004.T"
+    },
+    {
+      "rank": 2,
+      "code": "5801",
+      "name": "古河電工",
+      "previousClose": 2107,
+      "pts": 2178,
+      "ptsChangePct": 3.37,
+      "category": "Sector Alignment",
+      "thesis": "光通信関連、先物高とPTS反応（新規材料未確認）",
+      "condition": "フジクラ方向一致、初動高値突破、VWAP維持、出来高・売買代金増、板厚・スプレッド確認",
+      "skip": "9:10まで初値なし、過大GU、初動安値割れ、VWAP回復不能",
+      "redTeam": "前日終値が2120から2107へ低下、PTS先行、寄り天・材料出尽くしの可能性",
+      "confidence": "low",
+      "upProbability": null,
+      "expectationGap": null,
+      "institutionalFlow": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null,
+      "materialDirectness": "間接",
+      "revenueSensitivity": null,
+      "liquidity": null,
+      "source": "https://finance.yahoo.co.jp/quote/5801.T/forum"
+    },
+    {
+      "rank": 3,
+      "code": "9984",
+      "name": "ソフトバンクG",
+      "previousClose": 3135,
+      "pts": 3188.8,
+      "ptsChangePct": 1.72,
+      "category": "Sector Alignment",
+      "thesis": "AI投資関連、先物高とPTS反応（新規材料未確認）",
+      "condition": "日経先物・AI関連方向一致、初動高値突破、VWAP維持、出来高・売買代金増、板厚・スプレッド確認",
+      "skip": "9:10まで初値なし、過大GU、初動安値割れ、VWAP回復不能",
+      "redTeam": "保有資産評価と金利感応度、寄り天・材料出尽くしの可能性",
+      "confidence": "low",
+      "upProbability": null,
+      "expectationGap": null,
+      "institutionalFlow": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null,
+      "materialDirectness": "間接",
+      "revenueSensitivity": null,
+      "liquidity": null,
+      "source": "https://finance.yahoo.co.jp/quote/9984.T"
+    },
+    {
+      "rank": 4,
+      "code": "285A",
+      "name": "キオクシア",
+      "previousClose": 9644,
+      "pts": 9683,
+      "ptsChangePct": 0.4,
+      "category": "Sector Alignment",
+      "thesis": "メモリ関連、先物高とPTS反応（新規材料未確認）",
+      "condition": "メモリ同業方向一致、初動高値突破、VWAP維持、出来高・売買代金増、板厚・スプレッド確認",
+      "skip": "9:10まで初値なし、過大GU、初動安値割れ、VWAP回復不能",
+      "redTeam": "連騰後の利益確定、寄り天・材料出尽くしの可能性",
+      "confidence": "low",
+      "upProbability": null,
+      "expectationGap": null,
+      "institutionalFlow": null,
+      "rr": null,
+      "expectedProfit": null,
+      "maximumLoss": null,
+      "materialDirectness": "間接",
+      "revenueSensitivity": null,
+      "liquidity": null,
+      "source": "https://finance.yahoo.co.jp/quote/285A.T/forum"
+    }
+  ],
+  "evidenceGap": [
+    "当日市場情報原本・テーマsummary・前日close-review 404",
+    "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+    "保有10/14、実績10/5、監視10/2 blocked",
+    "独立モデル実行なし、厳密8:00固定なし",
+    "前日候補の始値・終値の組は未取得"
+  ],
+  "sources": [
+    "https://s.kabutan.jp/news/n202612030062/",
+    "https://s.kabutan.jp/news/n202612030125/",
+    "https://finance.yahoo.co.jp/quote/5801.T/forum",
+    "https://finance.yahoo.co.jp/quote/4004.T",
+    "https://finance.yahoo.co.jp/quote/9984.T",
+    "https://finance.yahoo.co.jp/quote/285A.T/forum",
+    "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+  ],
+  "holdingsAsOf": "2026-10-14",
+  "performanceAsOf": "2026-10-05",
+  "watchlistAsOf": "2026-10-02",
+  "previousReview": {
+    "backfilled": true,
+    "code": "5801",
+    "previousClose": 2120,
+    "close": 2107,
+    "open": null,
+    "entryConditionVerified": false
+  },
+  "rankDelta": [
+    {
+      "code": "5801",
+      "preWarningRank": 1,
+      "postWarningRank": 2,
+      "rankDelta": 1
+    },
+    {
+      "code": "4004",
+      "preWarningRank": 2,
+      "postWarningRank": 1,
+      "rankDelta": -1
+    },
+    {
+      "code": "9984",
+      "preWarningRank": 3,
+      "postWarningRank": 3,
+      "rankDelta": 0
+    },
+    {
+      "code": "285A",
+      "preWarningRank": 4,
+      "postWarningRank": 4,
+      "rankDelta": 0
+    }
+  ],
+  "opposition": [
+    {
+      "agentId": 23,
+      "status": "accepted",
+      "reason": "古河は前日終値下落とPTS最大上昇の組合せで寄り天警戒",
+      "rankDelta": [
+        {
+          "code": "5801",
+          "preWarningRank": 1,
+          "postWarningRank": 2,
+          "rankDelta": 1
+        },
+        {
+          "code": "4004",
+          "preWarningRank": 2,
+          "postWarningRank": 1,
+          "rankDelta": -1
+        },
+        {
+          "code": "9984",
+          "preWarningRank": 3,
+          "postWarningRank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "285A",
+          "preWarningRank": 4,
+          "postWarningRank": 4,
+          "rankDelta": 0
+        }
+      ]
+    },
+    {
+      "agentId": 29,
+      "status": "conditional",
+      "reason": "期待差未確認、全候補数値確率保留",
+      "conditionChanges": "寄り後確認必須"
+    }
+  ],
+  "improvements": [
+    {
+      "improvementId": "EXP-20261102-01",
+      "applied": true,
+      "affectedCandidates": [
+        "5801",
+        "4004"
+      ],
+      "rankDelta": [
+        {
+          "code": "5801",
+          "preWarningRank": 1,
+          "postWarningRank": 2,
+          "rankDelta": 1
+        },
+        {
+          "code": "4004",
+          "preWarningRank": 2,
+          "postWarningRank": 1,
+          "rankDelta": -1
+        },
+        {
+          "code": "9984",
+          "preWarningRank": 3,
+          "postWarningRank": 3,
+          "rankDelta": 0
+        },
+        {
+          "code": "285A",
+          "preWarningRank": 4,
+          "postWarningRank": 4,
+          "rankDelta": 0
+        }
+      ],
+      "conditionChanges": "過大GU見送り",
+      "reason": "古河PTS先行"
+    },
+    {
+      "improvementId": "EXP-20261102-02",
+      "applied": true,
+      "affectedCandidates": [
+        "5801"
+      ],
+      "rankDelta": null,
+      "conditionChanges": "始値不明につき取引成功計上なし",
+      "reason": "前日終値のみ補完"
+    },
+    {
+      "improvementId": "EXP-20261102-03",
+      "applied": true,
+      "affectedCandidates": [],
+      "rankDelta": null,
+      "conditionChanges": "保有・実績・監視 blocked",
+      "reason": "陳腐化"
+    }
+  ],
+  "agents": [
+    {
+      "agentId": 1,
+      "title": "投資委員会議長",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "古河を1→2位、レゾナックを2→1位へ変更"
+      ],
+      "novelContribution": "古河を1→2位、レゾナックを2→1位へ変更",
+      "decisionImpact": "古河を1→2位、レゾナックを2→1位へ変更",
+      "candidatesPromoted": [
+        "4004"
+      ],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 2,
+      "title": "投資方針・コンプライアンス担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "発注なし、古い保有情報を使用しない"
+      ],
+      "novelContribution": "発注なし、古い保有情報を使用しない",
+      "decisionImpact": "発注なし、古い保有情報を使用しない",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 3,
+      "title": "データ検証責任者",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "PTS差額から前日終値を逆算、古河前日比-0.61%、始値未取得"
+      ],
+      "novelContribution": "PTS差額から前日終値を逆算、古河前日比-0.61%、始値未取得",
+      "decisionImpact": "PTS差額から前日終値を逆算、古河前日比-0.61%、始値未取得",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 4,
+      "title": "グローバルマクロ担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "日経先物夜間+390、TOPIX先物+36"
+      ],
+      "novelContribution": "日経先物夜間+390、TOPIX先物+36",
+      "decisionImpact": "日経先物夜間+390、TOPIX先物+36",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 5,
+      "title": "金利・為替・商品担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 6,
+      "title": "米国株・AI担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 7,
+      "title": "日本市場・セクター担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "前日の日経は前引け61357.52から終値60632.73へ失速"
+      ],
+      "novelContribution": "前日の日経は前引け61357.52から終値60632.73へ失速",
+      "decisionImpact": "前日の日経は前引け61357.52から終値60632.73へ失速",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 8,
+      "title": "TDnet・IR・イベント担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 9,
+      "title": "スクリーニング・PTS担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 15,
+      "title": "デイトレ・価格行動担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "初動高値突破とVWAP維持を要求"
+      ],
+      "novelContribution": "初動高値突破とVWAP維持を要求",
+      "decisionImpact": "初動高値突破とVWAP維持を要求",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 16,
+      "title": "出来高・需給・板担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "板厚・売買代金・スプレッド確認まで保留"
+      ],
+      "novelContribution": "板厚・売買代金・スプレッド確認まで保留",
+      "decisionImpact": "板厚・売買代金・スプレッド確認まで保留",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 18,
+      "title": "執行設計担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "9:10初値未成立は見送り"
+      ],
+      "novelContribution": "9:10初値未成立は見送り",
+      "decisionImpact": "9:10初値未成立は見送り",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 20,
+      "title": "ポジション・RR担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "RR・期待利益・損失は価格構造確定までnull"
+      ],
+      "novelContribution": "RR・期待利益・損失は価格構造確定までnull",
+      "decisionImpact": "RR・期待利益・損失は価格構造確定までnull",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 21,
+      "title": "イベント・ストレス担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "先物反落時は見送り"
+      ],
+      "novelContribution": "先物反落時は見送り",
+      "decisionImpact": "先物反落時は見送り",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 22,
+      "title": "流動性・ギャップ担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "PTS数量未確認、過大GU見送り"
+      ],
+      "novelContribution": "PTS数量未確認、過大GU見送り",
+      "decisionImpact": "PTS数量未確認、過大GU見送り",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 23,
+      "title": "空売りファンド担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "古河PTS先行リスクで降格"
+      ],
+      "novelContribution": "古河PTS先行リスクで降格",
+      "decisionImpact": "古河PTS先行リスクで降格",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [
+        "古河PTS先行リスクで降格"
+      ],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 24,
+      "title": "前提破壊担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "新規受注・利益寄与未確認"
+      ],
+      "novelContribution": "新規受注・利益寄与未確認",
+      "decisionImpact": "新規受注・利益寄与未確認",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [
+        "新規受注・利益寄与未確認"
+      ],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 25,
+      "title": "失敗パターン担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "寄り天再発防止、前日比と始値比を分離"
+      ],
+      "novelContribution": "寄り天再発防止、前日比と始値比を分離",
+      "decisionImpact": "寄り天再発防止、前日比と始値比を分離",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [
+        "寄り天再発防止、前日比と始値比を分離"
+      ],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 28,
+      "title": "機関投資家需給担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 29,
+      "title": "決算期待値担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "期待差未確認で確率保留"
+      ],
+      "novelContribution": "期待差未確認で確率保留",
+      "decisionImpact": "期待差未確認で確率保留",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [
+        "期待差未確認で確率保留"
+      ],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 32,
+      "title": "ニュース・技術トレンド発掘担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 33,
+      "title": "テーマ・バリューチェーンマッピング担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 34,
+      "title": "テーマ実需・収益感応度検証担当",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [],
+      "novelContribution": null,
+      "decisionImpact": null,
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": true,
+      "backfilled": false
+    },
+    {
+      "agentId": 35,
+      "title": "初心者投資家モデル",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "PTS上昇を重視、古河トップ"
+      ],
+      "novelContribution": "PTS上昇を重視、古河トップ",
+      "decisionImpact": "PTS上昇を重視、古河トップ",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 36,
+      "title": "玄人個人投資家モデル",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "価格構造未確認で方向保留"
+      ],
+      "novelContribution": "価格構造未確認で方向保留",
+      "decisionImpact": "価格構造未確認で方向保留",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    },
+    {
+      "agentId": 37,
+      "title": "機関投資家モデル",
+      "taskPerformed": "役割別分析（独立実行ではない）",
+      "keyFindings": [
+        "期待差・容量未確認で方向保留"
+      ],
+      "novelContribution": "期待差・容量未確認で方向保留",
+      "decisionImpact": "期待差・容量未確認で方向保留",
+      "candidatesPromoted": [],
+      "candidatesRejected": [],
+      "risksFlagged": [],
+      "errorsOrMisses": [],
+      "confidence": "low",
+      "dataLimitations": [
+        "当日市場情報原本・テーマsummary・前日close-review 404",
+        "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+        "保有10/14、実績10/5、監視10/2 blocked",
+        "独立モデル実行なし、厳密8:00固定なし",
+        "前日候補の始値・終値の組は未取得"
+      ],
+      "sourcesUsed": [
+        "https://s.kabutan.jp/news/n202612030062/",
+        "https://s.kabutan.jp/news/n202612030125/",
+        "https://finance.yahoo.co.jp/quote/5801.T/forum",
+        "https://finance.yahoo.co.jp/quote/4004.T",
+        "https://finance.yahoo.co.jp/quote/9984.T",
+        "https://finance.yahoo.co.jp/quote/285A.T/forum",
+        "https://s.kabutan.jp/futures/日経225先物/news/n202612020653/"
+      ],
+      "duplicationWith": [],
+      "noMaterialContribution": false,
+      "backfilled": false
+    }
+  ],
+  "executionMode": "role simulation",
+  "finalDecisionMaker": "user",
+  "activitySaveFailure": false
+}
