@@ -137,6 +137,197 @@
         "https://s.kabutan.jp/stocks/8518/",
         "https://s.kabutan.jp/stocks/9432/"
       ]
+    },
+    {
+      "time": "2026-12-02T09:58:29+09:00",
+      "holdingsAsOf": "2026-10-14",
+      "holdingsSha": "14d004cb383a6088813bed3fca7f396cc4dc8059",
+      "rows": [
+        {
+          "code": "2926",
+          "quantity": 1000,
+          "cost": 119,
+          "price": 103,
+          "time": "09:00",
+          "volume": 67900,
+          "turnover": 7000000,
+          "vwap": 103,
+          "support": 101,
+          "resistance": 104,
+          "credit": {
+            "date": "2026-11-27",
+            "publicationDate": null,
+            "buy": 413800,
+            "sell": 23700,
+            "ratio": 17.46,
+            "buyChange": 1300,
+            "sellChange": 5600
+          },
+          "decision": "見送り",
+          "reason": "約定1回、買い残微増",
+          "pnl": -16000
+        },
+        {
+          "code": "4597",
+          "quantity": 3000,
+          "cost": 28.66,
+          "price": 27,
+          "time": "09:43",
+          "volume": 53229000,
+          "turnover": 1386000000,
+          "vwap": 26.04,
+          "support": 26,
+          "resistance": 29,
+          "credit": {
+            "date": "2026-11-27",
+            "publicationDate": null,
+            "buy": 17903500,
+            "sell": 5452400,
+            "ratio": 3.28,
+            "buyChange": -5546000,
+            "sellChange": 1155900
+          },
+          "decision": "候補",
+          "reason": "26円から回復、VWAP上、週次買い残減少",
+          "pnl": -4980
+        },
+        {
+          "code": "5016",
+          "quantity": 200,
+          "cost": 3696,
+          "price": 2188.5,
+          "time": "09:36",
+          "volume": 5297700,
+          "turnover": 11562000000,
+          "vwap": 2182.48,
+          "support": 2162,
+          "resistance": 2208,
+          "credit": {
+            "date": "2026-11-27",
+            "publicationDate": null,
+            "buy": 13822000,
+            "sell": 859600,
+            "ratio": 16.08,
+            "buyChange": -1173300,
+            "sellChange": 131300
+          },
+          "decision": "候補",
+          "reason": "前日高値突破、VWAP上、日次買い残微増に注意",
+          "pnl": -301500
+        },
+        {
+          "code": "5027",
+          "quantity": 600,
+          "cost": 811.66,
+          "price": 608,
+          "time": "09:17",
+          "volume": 16900,
+          "turnover": 10000000,
+          "vwap": 610.88,
+          "support": 607,
+          "resistance": 616,
+          "credit": {
+            "date": "2026-11-27",
+            "publicationDate": null,
+            "buy": 1135800,
+            "sell": 0,
+            "ratio": null,
+            "buyChange": -36200,
+            "sellChange": 0
+          },
+          "decision": "見送り",
+          "reason": "VWAP下、朝高値から反落",
+          "pnl": -122196
+        },
+        {
+          "code": "8518",
+          "quantity": 200,
+          "cost": 162,
+          "price": 113,
+          "time": "09:39",
+          "volume": 8400,
+          "turnover": 1000000,
+          "vwap": 113.92,
+          "support": 112,
+          "resistance": 114,
+          "credit": {
+            "date": "2026-11-27",
+            "publicationDate": null,
+            "buy": 1556600,
+            "sell": 0,
+            "ratio": null,
+            "buyChange": -44900,
+            "sellChange": 0
+          },
+          "decision": "見送り",
+          "reason": "VWAP下、安値圏",
+          "pnl": -9800
+        },
+        {
+          "code": "9432",
+          "quantity": 200,
+          "cost": 176.8,
+          "price": 167.3,
+          "time": "09:23",
+          "volume": 34507300,
+          "turnover": 5779000000,
+          "vwap": 167.47,
+          "support": 167,
+          "resistance": 168,
+          "credit": {
+            "date": "2026-11-27",
+            "publicationDate": null,
+            "buy": 72681400,
+            "sell": 6796200,
+            "ratio": 10.69,
+            "buyChange": -2655200,
+            "sellChange": 208800
+          },
+          "decision": "見送り",
+          "reason": "VWAP下、前日比下落",
+          "pnl": -1900
+        }
+      ],
+      "total": -456376,
+      "delta": 23460,
+      "deltaBasis": "前回参考値（前日終値）",
+      "previousAuditMissing": false,
+      "jx": {
+        "state": "判定保留",
+        "previousState": "判定保留",
+        "stateChanged": false,
+        "price": 2188.5,
+        "high": 2208,
+        "low": 2162,
+        "volume": 5297700,
+        "vwap": 2182.48,
+        "creditDate": "2026-11-30",
+        "publicationDate": null,
+        "buy": 13879600,
+        "sell": 778100,
+        "ratio": 17.84,
+        "creditBasis": "前回記録の値、再検証未完了",
+        "reason": "価格反発、日次信用悪化、相対強度混在",
+        "peers": {
+          "Mitsui": 4.33,
+          "Fujikura": 7.76
+        }
+      },
+      "limitations": [
+        "価格時刻不統一",
+        "信用残正式公表日未確認",
+        "機関別空売り未取得",
+        "JX以外相対強度未取得"
+      ],
+      "sources": [
+        "https://jpxshort.net/stockdetail/5016",
+        "https://s.kabutan.jp/stocks/2926/",
+        "https://s.kabutan.jp/stocks/4597/",
+        "https://s.kabutan.jp/stocks/5016/",
+        "https://s.kabutan.jp/stocks/5027/",
+        "https://s.kabutan.jp/stocks/8518/",
+        "https://s.kabutan.jp/stocks/9432/"
+      ]
     }
   ]
 }
