@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-03",
+  "informationCutoff": "2026-12-03T08:00:00+09:00",
+  "predictionLockedAt": null,
+  "benchmarkEligible": false,
+  "backfilled": false,
+  "commonCandidateSet": [
+    "4004",
+    "5801",
+    "9984",
+    "285A"
+  ],
+  "evidenceGap": [
+    "当日市場情報原本・テーマsummary・前日close-review 404",
+    "PTS数量、機関需給、コンセンサス、一次IR、米国確定指数、寄り後実測未取得",
+    "保有10/14、実績10/5、監視10/2 blocked",
+    "独立モデル実行なし、厳密8:00固定なし",
+    "前日候補の始値・終値の組は未取得"
+  ],
+  "modelPredictions": [
+    {
+      "agentId": 35,
+      "topPick": "5801",
+      "avoidPick": null,
+      "predictions": [
+        {
+          "code": "4004",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "momentum"
+          ],
+          "thesis": "PTS上昇と先物高",
+          "invalidation": "初動安値割れ、VWAP回復不能"
+        },
+        {
+          "code": "5801",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "momentum"
+          ],
+          "thesis": "PTS上昇と先物高",
+          "invalidation": "初動安値割れ、VWAP回復不能"
+        },
+        {
+          "code": "9984",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "momentum"
+          ],
+          "thesis": "PTS上昇と先物高",
+          "invalidation": "初動安値割れ、VWAP回復不能"
+        },
+        {
+          "code": "285A",
+          "direction": "UP",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "momentum"
+          ],
+          "thesis": "PTS上昇と先物高",
+          "invalidation": "初動安値割れ、VWAP回復不能"
+        }
+      ]
+    },
+    {
+      "agentId": 36,
+      "topPick": null,
+      "avoidPick": null,
+      "predictions": [
+        {
+          "code": "4004",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "price_action",
+            "liquidity"
+          ],
+          "thesis": "寄り後価格構造未確認",
+          "invalidation": "初動安値割れ、VWAP回復不能"
+        },
+        {
+          "code": "5801",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "price_action",
+            "liquidity"
+          ],
+          "thesis": "寄り後価格構造未確認",
+          "invalidation": "初動安値割れ、VWAP回復不能"
+        },
+        {
+          "code": "9984",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "price_action",
+            "liquidity"
+          ],
+          "thesis": "寄り後価格構造未確認",
+          "invalidation": "初動安値割れ、VWAP回復不能"
+        },
+        {
+          "code": "285A",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "price_action",
+            "liquidity"
+          ],
+          "thesis": "寄り後価格構造未確認",
+          "invalidation": "初動安値割れ、VWAP回復不能"
+        }
+      ]
+    },
+    {
+      "agentId": 37,
+      "topPick": null,
+      "avoidPick": null,
+      "predictions": [
+        {
+          "code": "4004",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "expectation_gap",
+            "positioning"
+          ],
+          "thesis": "期待差・執行容量未確認",
+          "invalidation": "初動安値割れ、VWAP回復不能"
+        },
+        {
+          "code": "5801",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "expectation_gap",
+            "positioning"
+          ],
+          "thesis": "期待差・執行容量未確認",
+          "invalidation": "初動安値割れ、VWAP回復不能"
+        },
+        {
+          "code": "9984",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "expectation_gap",
+            "positioning"
+          ],
+          "thesis": "期待差・執行容量未確認",
+          "invalidation": "初動安値割れ、VWAP回復不能"
+        },
+        {
+          "code": "285A",
+          "direction": "ABSTAIN",
+          "relative": "ABSTAIN",
+          "tradeability": "WATCH",
+          "confidence": "low",
+          "reasonTags": [
+            "expectation_gap",
+            "positioning"
+          ],
+          "thesis": "期待差・執行容量未確認",
+          "invalidation": "初動安値割れ、VWAP回復不能"
+        }
+      ]
+    }
+  ]
+}
