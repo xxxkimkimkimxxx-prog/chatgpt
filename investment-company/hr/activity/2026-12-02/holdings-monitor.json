@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-02",
+  "runs": [
+    {
+      "time": "2026-12-02T09:04:18+09:00",
+      "holdingsAsOf": "2026-10-14",
+      "holdingsSha": "14d004cb383a6088813bed3fca7f396cc4dc8059",
+      "rows": [
+        {
+          "code": "2926",
+          "quantity": 1000,
+          "cost": 119,
+          "price": null,
+          "referencePrice": 102,
+          "referenceDate": "2026-12-01",
+          "referencePnl": -17000,
+          "volume": 112100,
+          "turnover": 11000000,
+          "vwap": 102.05,
+          "support": 101,
+          "resistance": 103,
+          "decision": "判定保留",
+          "reason": "当日東証価格・需給未取得"
+        },
+        {
+          "code": "4597",
+          "quantity": 3000,
+          "cost": 28.66,
+          "price": null,
+          "referencePrice": 27,
+          "referenceDate": "2026-12-01",
+          "referencePnl": -4980,
+          "volume": 127937900,
+          "turnover": 3519000000,
+          "vwap": 27.51,
+          "support": 27,
+          "resistance": 29,
+          "decision": "判定保留",
+          "reason": "当日東証価格・需給未取得"
+        },
+        {
+          "code": "5016",
+          "quantity": 200,
+          "cost": 3696,
+          "price": null,
+          "referencePrice": 2087,
+          "referenceDate": "2026-12-01",
+          "referencePnl": -321800,
+          "volume": 19244500,
+          "turnover": 40014000000,
+          "vwap": 2079.25,
+          "support": 2008.5,
+          "resistance": 2121.5,
+          "decision": "判定保留",
+          "reason": "当日東証価格・需給未取得"
+        },
+        {
+          "code": "5027",
+          "quantity": 600,
+          "cost": 811.66,
+          "price": null,
+          "referencePrice": 604,
+          "referenceDate": "2026-12-01",
+          "referencePnl": -124596,
+          "volume": 197000,
+          "turnover": 118000000,
+          "vwap": 601.38,
+          "support": 583,
+          "resistance": 613,
+          "decision": "判定保留",
+          "reason": "当日東証価格・需給未取得"
+        },
+        {
+          "code": "8518",
+          "quantity": 200,
+          "cost": 162,
+          "price": null,
+          "referencePrice": 113,
+          "referenceDate": "2026-12-01",
+          "referencePnl": -9800,
+          "volume": 22700,
+          "turnover": 3000000,
+          "vwap": 113.14,
+          "support": 112,
+          "resistance": 115,
+          "decision": "判定保留",
+          "reason": "当日東証価格・需給未取得"
+        },
+        {
+          "code": "9432",
+          "quantity": 200,
+          "cost": 176.8,
+          "price": null,
+          "referencePrice": 168.5,
+          "referenceDate": "2026-12-01",
+          "referencePnl": -1660,
+          "volume": 153593400,
+          "turnover": 25858000000,
+          "vwap": 168.35,
+          "support": 167,
+          "resistance": 169.5,
+          "decision": "判定保留",
+          "reason": "当日東証価格・需給未取得"
+        }
+      ],
+      "total": null,
+      "delta": null,
+      "referenceTotal": -479836,
+      "previousAuditMissing": true,
+      "jx": {
+        "state": "判定保留",
+        "previousState": "一巡兆候",
+        "creditDate": "2026-11-30",
+        "publicationDate": null,
+        "buy": 13879600,
+        "sell": 778100,
+        "ratio": 17.84,
+        "buyChange": 57600,
+        "sellChange": -81500,
+        "pts": 2167,
+        "ptsTime": "08:34",
+        "reason": "信用倍率悪化、当日東証価格未取得",
+        "stateChanged": null
+      },
+      "limitations": [
+        "当日東証価格未取得",
+        "信用残正式公表日未確認",
+        "機関別・相対強度未確認",
+        "前日17時監査記録欠落"
+      ],
+      "sources": [
+        "https://jpxshort.net/stockdetail/5016",
+        "https://s.kabutan.jp/stocks/2926/",
+        "https://s.kabutan.jp/stocks/4597/",
+        "https://s.kabutan.jp/stocks/5016/",
+        "https://s.kabutan.jp/stocks/5027/",
+        "https://s.kabutan.jp/stocks/8518/",
+        "https://s.kabutan.jp/stocks/9432/"
+      ]
+    }
+  ]
+}
