@@ -124,6 +124,8 @@ meter { width: min(7rem, 100%); height: .75rem; accent-color: var(--accent); }
 
 .overview, .organization { display: grid; gap: 1.15rem; }
 .overview > :first-child, .organization > :first-child { margin-block: .2rem .35rem; }
+.recap-row > * + * { margin-top: .2rem; }
+.recap-row summary { width: fit-content; min-height: 1.6rem; }
 .summary-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .85rem; }
 .summary-card { position: relative; min-width: 0; display: grid; align-content: start; gap: .35rem; border: 1px solid var(--line); border-radius: var(--radius); background: var(--paper); padding: .94rem 1.02rem; box-shadow: 0 1px 3px #142b4610; }
 .summary-card.primary { border-top: 3px solid #2b9b91; padding-top: calc(.94rem - 2px); }
