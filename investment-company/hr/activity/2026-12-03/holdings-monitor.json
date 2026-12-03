@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-03",
+  "runs": [
+    {
+      "time": "10:58:23+09:00",
+      "holdingsAsOf": "2026-10-14",
+      "previousRecordMissing": true,
+      "positions": [
+        {
+          "code": "2926",
+          "quantity": 1000,
+          "averageCost": 119,
+          "previousClose": 102,
+          "referencePnl": -17000,
+          "currentPrice": null,
+          "support": 102,
+          "resistance": "103–104",
+          "decision": "判定保留",
+          "reason": "当日価格・需給未取得"
+        },
+        {
+          "code": "4597",
+          "quantity": 3000,
+          "averageCost": 28.66,
+          "previousClose": 26,
+          "referencePnl": -7980,
+          "currentPrice": null,
+          "support": 26,
+          "resistance": "27–28",
+          "decision": "判定保留",
+          "reason": "当日価格・需給未取得"
+        },
+        {
+          "code": "5016",
+          "quantity": 200,
+          "averageCost": 3696,
+          "previousClose": 2057,
+          "referencePnl": -327800,
+          "currentPrice": null,
+          "support": "2000–2047",
+          "resistance": "2087–2128",
+          "decision": "判定保留",
+          "reason": "当日価格・需給未取得"
+        },
+        {
+          "code": "5027",
+          "quantity": 600,
+          "averageCost": 811.66,
+          "previousClose": 592,
+          "referencePnl": -131796,
+          "currentPrice": null,
+          "support": "583–588",
+          "resistance": "600–616",
+          "decision": "判定保留",
+          "reason": "当日価格・需給未取得"
+        },
+        {
+          "code": "8518",
+          "quantity": 200,
+          "averageCost": 162,
+          "previousClose": 113,
+          "referencePnl": -9800,
+          "currentPrice": null,
+          "support": 112,
+          "resistance": 114,
+          "decision": "判定保留",
+          "reason": "当日価格・需給未取得"
+        },
+        {
+          "code": "9432",
+          "quantity": 200,
+          "averageCost": 176.8,
+          "previousClose": 167.8,
+          "referencePnl": -1800,
+          "currentPrice": null,
+          "support": 167,
+          "resistance": "168.5–169",
+          "decision": "判定保留",
+          "reason": "当日価格・需給未取得"
+        }
+      ],
+      "referencePnl": -496176,
+      "currentPnl": null,
+      "jx": {
+        "state": "判定保留",
+        "previousClose": 2057,
+        "previousHigh": 2210.5,
+        "previousLow": 2047,
+        "previousVolume": 22758200,
+        "previousVwap": 2128.3,
+        "jsf": {
+          "date": "2026-12-01",
+          "loan": 1286400,
+          "loanChange": -5300,
+          "stockLoan": 45000,
+          "stockLoanChange": -11000,
+          "ratio": 28.59
+        },
+        "reason": "当日価格未取得"
+      },
+      "sources": [
+        "https://finance.matsui.co.jp/stock/5016/index",
+        "https://finance.stockweather.co.jp/contents/stockdetail.aspx?cntcode=JP&contents=1&exctype=01&skubun=1&stkcode=5016"
+      ]
+    }
+  ]
+}
