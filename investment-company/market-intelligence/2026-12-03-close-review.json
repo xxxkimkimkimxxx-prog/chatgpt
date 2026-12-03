@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-03",
+  "executionMode": "role_based_analysis_not_independent",
+  "source": "hr/activity/2026-12-03/daytrade.json",
+  "sourceSha": "bc87b106e9b2596003e5e42f0c591f6939f98d3d",
+  "evidenceGap": [
+    "当日確定OHLC・TOPIX未取得（検索結果は12/2まで）",
+    "執行実測なし",
+    "12/2人事日次404",
+    "前週W48週次404、11/24・26朝記録404、11/24〜27日次404",
+    "当日市場情報・テーマsummary404"
+  ],
+  "candidates": [
+    {
+      "code": "4004",
+      "rank": 1,
+      "previousClose": null,
+      "reportedPreviousClose": 14100,
+      "open": null,
+      "close": null,
+      "previousCloseToClose": null,
+      "openToClose": null,
+      "entryConditionVerified": null,
+      "signalVerdict": "unverified",
+      "executionVerdict": "unverified",
+      "vwap": null,
+      "mfe": null,
+      "mae": null
+    },
+    {
+      "code": "5801",
+      "rank": 2,
+      "previousClose": null,
+      "reportedPreviousClose": 2107,
+      "open": null,
+      "close": null,
+      "previousCloseToClose": null,
+      "openToClose": null,
+      "entryConditionVerified": null,
+      "signalVerdict": "unverified",
+      "executionVerdict": "unverified",
+      "vwap": null,
+      "mfe": null,
+      "mae": null
+    },
+    {
+      "code": "9984",
+      "rank": 3,
+      "previousClose": null,
+      "reportedPreviousClose": 3135,
+      "open": null,
+      "close": null,
+      "previousCloseToClose": null,
+      "openToClose": null,
+      "entryConditionVerified": null,
+      "signalVerdict": "unverified",
+      "executionVerdict": "unverified",
+      "vwap": null,
+      "mfe": null,
+      "mae": null
+    },
+    {
+      "code": "285A",
+      "rank": 4,
+      "previousClose": null,
+      "reportedPreviousClose": 9644,
+      "open": null,
+      "close": null,
+      "previousCloseToClose": null,
+      "openToClose": null,
+      "entryConditionVerified": null,
+      "signalVerdict": "unverified",
+      "executionVerdict": "unverified",
+      "vwap": null,
+      "mfe": null,
+      "mae": null
+    }
+  ],
+  "topix": {
+    "open": null,
+    "close": null
+  },
+  "sourcesChecked": [
+    "https://jp.investing.com/indices/topix-historical-data",
+    "https://finance.stockweather.co.jp/contents/stockdetail.aspx?cntcode=JP&contents=2&exctype=01&ptype=D&skubun=1&stkcode=4004"
+  ],
+  "priorDayReference": {
+    "date": "2026-12-02",
+    "code": "4004",
+    "open": 14685,
+    "close": 14100,
+    "previousClose": 14085,
+    "openToClosePct": -3.9837,
+    "previousCloseToClosePct": 0.1065,
+    "backfilled": true,
+    "source": "https://finance.stockweather.co.jp/contents/stockdetail.aspx?cntcode=JP&contents=2&exctype=01&ptype=D&skubun=1&stkcode=4004"
+  }
+}
