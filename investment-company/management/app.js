@@ -2,6 +2,7 @@ import { date, el, empty, heading, link } from "./ui.js";
 import { overview, organization } from "./overview.js";
 import { cases, flow, committee } from "./case-views.js";
 import { people, models } from "./analysis-views.js";
+import { loadDaytradeRecap } from "./daytrade-recap.js";
 
 const pages = {
   overview: { title: "経営トップ", render: overview },
@@ -29,6 +30,13 @@ const menu = new Map(Object.entries(pages).map(([id, page]) => [
 ]));
 navigation.replaceChildren(...menu.values());
 
+async function readPublicJson(path) {
+  const response = await fetch(`../../${path}`, { cache: "no-store" });
+  if (response.status === 404) return null;
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  return response.json();
+}
+
 function render(focus = false) {
   const [key, query] = window.location.hash.slice(1).split("?");
   const id = menu.has(key) ? key : "overview";
@@ -50,14 +58,17 @@ async function refreshSnapshot() {
   view.setAttribute("aria-busy", "true");
   sourceStatus.textContent = "履歴を読み込み中";
   try {
-    const response = await fetch(snapshotPath, { cache: "no-store" });
+    const [response, recap] = await Promise.all([
+      fetch(snapshotPath, { cache: "no-store" }),
+      loadDaytradeRecap(readPublicJson).catch(() => null),
+    ]);
     if (!response.ok) throw new Error(`HTTP ${response.status}`);
     const data = await response.json();
     if (data.schemaVersion !== 1 || data.scope !== (local ? "local" : "repository") ||
         !data.organization || !Array.isArray(data.cases) || !data.metrics || !data.hr || !data.models) {
       throw new Error("Invalid snapshot");
     }
-    snapshot = data;
+    snapshot = { ...data, recap };
     render();
     sourceStatus.textContent = `${local ? "ローカル履歴" : "履歴表示"} · 最終観測 ${date(snapshot.updatedAt)}`;
   } catch {

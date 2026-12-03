@@ -53,3 +53,15 @@ python3 -B investment-company/operations/export_dashboard.py --include-local
 仮想取引を比較する場合は各モデルの結果に検証済みの `simulation` を添える。共通の `locked-daytrade-v1` は同日・現物ロング、1候補につき1取引、合計配分100%以下。各取引に `code`、`entryAt`、`exitAt`、`entryPrice`、`exitPrice`、`capitalWeight`、`costBps`（往復の元本比）、`executionVerified`、`source` を記録し、現金日は検証済みの空配列を使う。独立した再現検証は `simulation.replay` に `verified`、`source`、`executedCodes` を保存する。
 
 方向は始値→終値と対TOPIXで評価し、±0.5%未満を対象外とする。仮想運用の累積損益率と最大ドローダウンは日次の費用控除後資産曲線から集計する。シャープレシオは日次収益率、年252取引日・無リスク金利ゼロを用い、期待値は取引あたりの平均純リターン。比較可能件数と欠損を確認し、[既存の比較方法論](../investor-models/methodology.md)に従う。
+
+## 日次タスクの短い報告
+
+通知用の要約をリポジトリルートで出力する。
+
+```sh
+node investment-company/operations/daytrade-recap.mjs
+```
+
+先頭に日付と「上昇銘柄数・条件成立確認」の件数を出し、対象銘柄ごとに「仮説｜始値→終値と騰落率｜条件の確認結果」を1行にまとめる。寄り前は未確認の結果を明示する。引け後は同じ取引日と銘柄コードで元の仮説と照合する。元の引け後記録が欠けていて別途照合できた価格は、出典を添えて `market-intelligence/YYYY-MM-DD-verified-prices.json` に保存できる。売買条件と約定の判定は、その時点の記録を根拠にする。
+
+経営トップは同じ形式で、既存タスクが保存した最新の朝・引け後の資料を読み込む。時計や定期タスクの実行設定に関係なく、次に画面を開くか再読み込みした時点の保存データを使用する。

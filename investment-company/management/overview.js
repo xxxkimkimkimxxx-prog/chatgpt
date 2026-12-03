@@ -1,4 +1,5 @@
 import { badge, date, el, empty, heading, link, money, number, panel, percent } from "./ui.js";
+import { conditionResult, priceResult, recapHeadline } from "./daytrade-recap.js";
 
 const statuses = {
   running: ["稼働中", "info"],
@@ -28,6 +29,27 @@ function summaryCard(label, value, note, tone = "", primary = false) {
     el("p", { class: "summary-label" }, label),
     el("p", { class: `summary-value ${tone}` }, value),
     el("p", { class: "summary-note" }, note));
+}
+
+function daytradeRecap(recap) {
+  if (!recap) return panel("デイトレの仮説と結果", empty("当日の資料を取得できませんでした。"));
+  return panel("デイトレの仮説と結果",
+    el("p", { class: "muted" }, `${recap.date} · ${recapHeadline(recap)}`),
+    recap.models ? el("p", { class: "muted small" }, recap.models) : null,
+    el("ul", { class: "list" }, ...recap.candidates.map(row =>
+      el("li", { class: "recap-row" },
+        el("h3", {}, `${row.code} ${row.name}`),
+        el("p", {}, el("strong", {}, "仮説 "), row.hypothesis),
+        el("p", {}, el("strong", {}, "始値→終値 "), priceResult(row)),
+        el("p", { class: "muted small" }, conditionResult(row)),
+        row.condition || row.skip ? el("details", {},
+          el("summary", {}, "朝の判断条件"),
+          row.condition ? el("p", {}, row.condition) : null,
+          row.skip ? el("p", { class: "muted" }, `見送り条件 ${row.skip}`) : null) : null))),
+    el("div", { class: "panel-actions" },
+      sourceLink(recap.forecastSource, "朝の仮説"), sourceLink(recap.reviewSource, "引け後の原本"),
+      sourceLink(recap.verifiedSource, "価格の追加照合"), sourceLink(recap.modelSource, "モデル記録")),
+    el("p", { class: "muted small" }, "株価の動きは市場実測。約定や損益は別途確認します。"));
 }
 
 function observations(metrics) {
@@ -99,6 +121,7 @@ export function overview(data) {
 
   return el("div", { class: "overview" },
     heading("経営トップ", "案件、組織の活動と投資成績を確認できます。"),
+    daytradeRecap(data.recap),
     el("div", { class: "summary-grid" },
       summaryCard("総社員数", number(data.organization?.headcount), `${number(data.organization?.departments?.length)}部署`, "", true),
       summaryCard("進行中の案件", number(activeCount ?? active.length), "記録上の稼働・待機"),
